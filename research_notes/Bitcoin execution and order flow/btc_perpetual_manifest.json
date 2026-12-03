@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-10.zip",
+    "sha256": "da3ed73cd4316854f48567321752ddc53f976cc37c9ef1fa57c1230eb0e17fec",
+    "bars": 44640,
+    "epoch_unit": "ms"
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",
+    "sha256": "601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba",
+    "bars": 43200,
+    "epoch_unit": "ms"
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-01.zip",
+    "sha256": "6ba8499ddaae539e72e75a21d1b9598d5aff5f6cea5f3ceda640ba7c000e23d4",
+    "bars": 1440,
+    "epoch_unit": "ms"
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/1m/BTCUSDT-1m-2026-10.zip",
+    "sha256": "f561e7554c3212f1e8c927bbbeff628524648a857c50140ccd3b2c1f34e2855b",
+    "bars": 44640,
+    "epoch_unit": "ms"
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",
+    "sha256": "f98e7f01264d59f76df929c6c8713143031ce59571e953cfd25c0098245c252d",
+    "bars": 43200,
+    "epoch_unit": "ms"
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/daily/premiumIndexKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-01.zip",
+    "sha256": "1643ccda167990f93678ca10dae3df9fc704bacf5699bd557dd7a739c6be718e",
+    "bars": 1440,
+    "epoch_unit": "ms"
+  }
+]

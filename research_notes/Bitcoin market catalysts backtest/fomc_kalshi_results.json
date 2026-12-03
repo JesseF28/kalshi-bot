@@ -1,0 +1,182 @@
+{
+  "available": 7,
+  "scheduled_events": 15,
+  "unscored": {
+    "KXBTC15M-25JAN291430": "market unavailable from both endpoints",
+    "KXBTC15M-25MAR191430": "market unavailable from both endpoints",
+    "KXBTC15M-25MAY071430": "market unavailable from both endpoints",
+    "KXBTC15M-25JUN181430": "market unavailable from both endpoints",
+    "KXBTC15M-25JUL301430": "market unavailable from both endpoints",
+    "KXBTC15M-25SEP171430": "market unavailable from both endpoints",
+    "KXBTC15M-25OCT291430": "market unavailable from both endpoints",
+    "KXBTC15M-25DEC101430": "market unavailable from both endpoints"
+  },
+  "all_scored": {
+    "n": 7,
+    "wins": 5,
+    "win_rate": 0.71428571,
+    "average_ask": 0.57285714,
+    "gross_per_contract": 0.14142857,
+    "net_per_contract": 0.12531429,
+    "net_rounding_to_cent_per_contract": 0.12142857,
+    "net_total": 0.8772,
+    "net_per_contract_with_additional_fill_cost_cents": {
+      "-2": 0.14531429,
+      "-1": 0.13531429,
+      "0": 0.12531429,
+      "1": 0.11531429,
+      "2": 0.10531429
+    },
+    "trade_count_by_utc_day": {
+      "2026-01-28": 1,
+      "2026-03-18": 1,
+      "2026-04-29": 1,
+      "2026-06-17": 1,
+      "2026-07-29": 1,
+      "2026-09-16": 1,
+      "2026-10-28": 1
+    },
+    "net_total_by_utc_day": {
+      "2026-01-28": 0.3145,
+      "2026-03-18": 0.2562,
+      "2026-04-29": -0.4774,
+      "2026-06-17": 0.295,
+      "2026-07-29": 0.4029,
+      "2026-09-16": -0.5175,
+      "2026-10-28": 0.6035
+    }
+  },
+  "drop_best_trade": {
+    "n": 6,
+    "wins": 4,
+    "win_rate": 0.66666667,
+    "average_ask": 0.605,
+    "gross_per_contract": 0.06166667,
+    "net_per_contract": 0.04561667,
+    "net_rounding_to_cent_per_contract": 0.04166667,
+    "net_total": 0.2737,
+    "net_per_contract_with_additional_fill_cost_cents": {
+      "-2": 0.06561667,
+      "-1": 0.05561667,
+      "0": 0.04561667,
+      "1": 0.03561667,
+      "2": 0.02561667
+    },
+    "trade_count_by_utc_day": {
+      "2026-09-16": 1,
+      "2026-04-29": 1,
+      "2026-03-18": 1,
+      "2026-06-17": 1,
+      "2026-01-28": 1,
+      "2026-07-29": 1
+    },
+    "net_total_by_utc_day": {
+      "2026-01-28": 0.3145,
+      "2026-03-18": 0.2562,
+      "2026-04-29": -0.4774,
+      "2026-06-17": 0.295,
+      "2026-07-29": 0.4029,
+      "2026-09-16": -0.5175
+    }
+  },
+  "trades": [
+    {
+      "open_ts": 1769627700,
+      "close_ts": 1769628600,
+      "date": "2026-01-28",
+      "side": "yes",
+      "first_bar_bp": -20.40784418833264,
+      "ticker": "KXBTC15M-26JAN281430-30",
+      "official_result": "yes",
+      "win": true,
+      "ask": "0.6700",
+      "gross": "0.3300",
+      "net": "0.3145",
+      "net_cent": "0.31"
+    },
+    {
+      "open_ts": 1773857700,
+      "close_ts": 1773858600,
+      "date": "2026-03-18",
+      "side": "no",
+      "first_bar_bp": 40.0864806458423,
+      "ticker": "KXBTC15M-26MAR181430-30",
+      "official_result": "no",
+      "win": true,
+      "ask": "0.7300",
+      "gross": "0.2700",
+      "net": "0.2562",
+      "net_cent": "0.25"
+    },
+    {
+      "open_ts": 1777486500,
+      "close_ts": 1777487400,
+      "date": "2026-04-29",
+      "side": "yes",
+      "first_bar_bp": -130.14281213903135,
+      "ticker": "KXBTC15M-26APR291430-30",
+      "official_result": "no",
+      "win": false,
+      "ask": "0.4600",
+      "gross": "-0.4600",
+      "net": "-0.4774",
+      "net_cent": "-0.48"
+    },
+    {
+      "open_ts": 1781720100,
+      "close_ts": 1781721000,
+      "date": "2026-06-17",
+      "side": "yes",
+      "first_bar_bp": -121.99281811472562,
+      "ticker": "KXBTC15M-26JUN171430-30",
+      "official_result": "yes",
+      "win": true,
+      "ask": "0.6900",
+      "gross": "0.3100",
+      "net": "0.2950",
+      "net_cent": "0.29"
+    },
+    {
+      "open_ts": 1785348900,
+      "close_ts": 1785349800,
+      "date": "2026-07-29",
+      "side": "no",
+      "first_bar_bp": 10.295655053078612,
+      "ticker": "KXBTC15M-26JUL291430-30",
+      "official_result": "no",
+      "win": true,
+      "ask": "0.5800",
+      "gross": "0.4200",
+      "net": "0.4029",
+      "net_cent": "0.40"
+    },
+    {
+      "open_ts": 1789582500,
+      "close_ts": 1789583400,
+      "date": "2026-09-16",
+      "side": "no",
+      "first_bar_bp": 3.637301876919796,
+      "ticker": "KXBTC15M-26SEP161430-30",
+      "official_result": "yes",
+      "win": false,
+      "ask": "0.5000",
+      "gross": "-0.5000",
+      "net": "-0.5175",
+      "net_cent": "-0.52"
+    },
+    {
+      "open_ts": 1793211300,
+      "close_ts": 1793212200,
+      "date": "2026-10-28",
+      "side": "yes",
+      "first_bar_bp": -3.464011443975457,
+      "ticker": "KXBTC15M-26OCT281430-30",
+      "official_result": "yes",
+      "win": true,
+      "ask": "0.3800",
+      "gross": "0.6200",
+      "net": "0.6035",
+      "net_cent": "0.60"
+    }
+  ]
+}

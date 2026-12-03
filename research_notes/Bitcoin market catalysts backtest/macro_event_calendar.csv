@@ -1,0 +1,289 @@
+event_type,release_et,release_utc,source
+Payrolls,2021-04-02T08:30:00-04:00,2021-04-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_04022021.htm
+PPI,2021-04-09T08:30:00-04:00,2021-04-09T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_04092021.htm
+CPI,2021-04-13T08:30:00-04:00,2021-04-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_04132021.htm
+FOMC statement,2021-04-28T14:00:00-04:00,2021-04-28T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm
+FOMC press conference,2021-04-28T14:30:00-04:00,2021-04-28T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2021-05-07T08:30:00-04:00,2021-05-07T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_05072021.htm
+CPI,2021-05-12T08:30:00-04:00,2021-05-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_05122021.htm
+PPI,2021-05-13T08:30:00-04:00,2021-05-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_05132021.htm
+Payrolls,2021-06-04T08:30:00-04:00,2021-06-04T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_06042021.htm
+CPI,2021-06-10T08:30:00-04:00,2021-06-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_06102021.htm
+PPI,2021-06-15T08:30:00-04:00,2021-06-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_06152021.htm
+FOMC statement,2021-06-16T14:00:00-04:00,2021-06-16T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm
+FOMC press conference,2021-06-16T14:30:00-04:00,2021-06-16T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2021-07-02T08:30:00-04:00,2021-07-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_07022021.htm
+CPI,2021-07-13T08:30:00-04:00,2021-07-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_07132021.htm
+PPI,2021-07-14T08:30:00-04:00,2021-07-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_07142021.htm
+FOMC statement,2021-07-28T14:00:00-04:00,2021-07-28T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm
+FOMC press conference,2021-07-28T14:30:00-04:00,2021-07-28T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2021-08-06T08:30:00-04:00,2021-08-06T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_08062021.htm
+CPI,2021-08-11T08:30:00-04:00,2021-08-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_08112021.htm
+PPI,2021-08-12T08:30:00-04:00,2021-08-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_08122021.htm
+Payrolls,2021-09-03T08:30:00-04:00,2021-09-03T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_09032021.htm
+PPI,2021-09-10T08:30:00-04:00,2021-09-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_09102021.htm
+CPI,2021-09-14T08:30:00-04:00,2021-09-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_09142021.htm
+FOMC statement,2021-09-22T14:00:00-04:00,2021-09-22T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm
+FOMC press conference,2021-09-22T14:30:00-04:00,2021-09-22T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2021-10-08T08:30:00-04:00,2021-10-08T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_10082021.htm
+CPI,2021-10-13T08:30:00-04:00,2021-10-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_10132021.htm
+PPI,2021-10-14T08:30:00-04:00,2021-10-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_10142021.htm
+FOMC statement,2021-11-03T14:00:00-04:00,2021-11-03T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm
+FOMC press conference,2021-11-03T14:30:00-04:00,2021-11-03T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2021-11-05T08:30:00-04:00,2021-11-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_11052021.htm
+PPI,2021-11-09T08:30:00-05:00,2021-11-09T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_11092021.htm
+CPI,2021-11-10T08:30:00-05:00,2021-11-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_11102021.htm
+Payrolls,2021-12-03T08:30:00-05:00,2021-12-03T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_12032021.htm
+CPI,2021-12-10T08:30:00-05:00,2021-12-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_12102021.htm
+PPI,2021-12-14T08:30:00-05:00,2021-12-14T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_12142021.htm
+FOMC statement,2021-12-15T14:00:00-05:00,2021-12-15T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm
+FOMC press conference,2021-12-15T14:30:00-05:00,2021-12-15T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-01-07T08:30:00-05:00,2022-01-07T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_01072022.htm
+CPI,2022-01-12T08:30:00-05:00,2022-01-12T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_01122022.htm
+PPI,2022-01-13T08:30:00-05:00,2022-01-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_01132022.htm
+FOMC statement,2022-01-26T14:00:00-05:00,2022-01-26T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm
+FOMC press conference,2022-01-26T14:30:00-05:00,2022-01-26T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-02-04T08:30:00-05:00,2022-02-04T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_02042022.htm
+CPI,2022-02-10T08:30:00-05:00,2022-02-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_02102022.htm
+PPI,2022-02-15T08:30:00-05:00,2022-02-15T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_02152022.htm
+Payrolls,2022-03-04T08:30:00-05:00,2022-03-04T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_03042022.htm
+CPI,2022-03-10T08:30:00-05:00,2022-03-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_03102022.htm
+PPI,2022-03-15T08:30:00-04:00,2022-03-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_03152022.htm
+FOMC statement,2022-03-16T14:00:00-04:00,2022-03-16T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm
+FOMC press conference,2022-03-16T14:30:00-04:00,2022-03-16T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-04-01T08:30:00-04:00,2022-04-01T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_04012022.htm
+CPI,2022-04-12T08:30:00-04:00,2022-04-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_04122022.htm
+PPI,2022-04-13T08:30:00-04:00,2022-04-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_04132022.htm
+FOMC statement,2022-05-04T14:00:00-04:00,2022-05-04T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm
+FOMC press conference,2022-05-04T14:30:00-04:00,2022-05-04T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-05-06T08:30:00-04:00,2022-05-06T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_05062022.htm
+CPI,2022-05-11T08:30:00-04:00,2022-05-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_05112022.htm
+PPI,2022-05-12T08:30:00-04:00,2022-05-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_05122022.htm
+Payrolls,2022-06-03T08:30:00-04:00,2022-06-03T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_06032022.htm
+CPI,2022-06-10T08:30:00-04:00,2022-06-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_06102022.htm
+PPI,2022-06-14T08:30:00-04:00,2022-06-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_06142022.htm
+FOMC statement,2022-06-15T14:00:00-04:00,2022-06-15T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm
+FOMC press conference,2022-06-15T14:30:00-04:00,2022-06-15T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-07-08T08:30:00-04:00,2022-07-08T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_07082022.htm
+CPI,2022-07-13T08:30:00-04:00,2022-07-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_07132022.htm
+PPI,2022-07-14T08:30:00-04:00,2022-07-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_07142022.htm
+FOMC statement,2022-07-27T14:00:00-04:00,2022-07-27T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm
+FOMC press conference,2022-07-27T14:30:00-04:00,2022-07-27T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-08-05T08:30:00-04:00,2022-08-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_08052022.htm
+CPI,2022-08-10T08:30:00-04:00,2022-08-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_08102022.htm
+PPI,2022-08-11T08:30:00-04:00,2022-08-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_08112022.htm
+Payrolls,2022-09-02T08:30:00-04:00,2022-09-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_09022022.htm
+CPI,2022-09-13T08:30:00-04:00,2022-09-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_09132022.htm
+PPI,2022-09-14T08:30:00-04:00,2022-09-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_09142022.htm
+FOMC statement,2022-09-21T14:00:00-04:00,2022-09-21T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm
+FOMC press conference,2022-09-21T14:30:00-04:00,2022-09-21T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-10-07T08:30:00-04:00,2022-10-07T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_10072022.htm
+PPI,2022-10-12T08:30:00-04:00,2022-10-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_10122022.htm
+CPI,2022-10-13T08:30:00-04:00,2022-10-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_10132022.htm
+FOMC statement,2022-11-02T14:00:00-04:00,2022-11-02T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm
+FOMC press conference,2022-11-02T14:30:00-04:00,2022-11-02T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2022-11-04T08:30:00-04:00,2022-11-04T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_11042022.htm
+CPI,2022-11-10T08:30:00-05:00,2022-11-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_11102022.htm
+PPI,2022-11-15T08:30:00-05:00,2022-11-15T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_11152022.htm
+Payrolls,2022-12-02T08:30:00-05:00,2022-12-02T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_12022022.htm
+PPI,2022-12-09T08:30:00-05:00,2022-12-09T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_12092022.htm
+CPI,2022-12-13T08:30:00-05:00,2022-12-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_12132022.htm
+FOMC statement,2022-12-14T14:00:00-05:00,2022-12-14T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm
+FOMC press conference,2022-12-14T14:30:00-05:00,2022-12-14T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-01-06T08:30:00-05:00,2023-01-06T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_01062023.htm
+CPI,2023-01-12T08:30:00-05:00,2023-01-12T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_01122023.htm
+PPI,2023-01-18T08:30:00-05:00,2023-01-18T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_01182023.htm
+FOMC statement,2023-02-01T14:00:00-05:00,2023-02-01T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm
+FOMC press conference,2023-02-01T14:30:00-05:00,2023-02-01T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-02-03T08:30:00-05:00,2023-02-03T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_02032023.htm
+CPI,2023-02-14T08:30:00-05:00,2023-02-14T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_02142023.htm
+PPI,2023-02-16T08:30:00-05:00,2023-02-16T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_02162023.htm
+Payrolls,2023-03-10T08:30:00-05:00,2023-03-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_03102023.htm
+CPI,2023-03-14T08:30:00-04:00,2023-03-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_03142023.htm
+PPI,2023-03-15T08:30:00-04:00,2023-03-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_03152023.htm
+FOMC statement,2023-03-22T14:00:00-04:00,2023-03-22T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm
+FOMC press conference,2023-03-22T14:30:00-04:00,2023-03-22T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-04-07T08:30:00-04:00,2023-04-07T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_04072023.htm
+CPI,2023-04-12T08:30:00-04:00,2023-04-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_04122023.htm
+PPI,2023-04-13T08:30:00-04:00,2023-04-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_04132023.htm
+FOMC statement,2023-05-03T14:00:00-04:00,2023-05-03T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm
+FOMC press conference,2023-05-03T14:30:00-04:00,2023-05-03T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-05-05T08:30:00-04:00,2023-05-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_05052023.htm
+CPI,2023-05-10T08:30:00-04:00,2023-05-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_05102023.htm
+PPI,2023-05-11T08:30:00-04:00,2023-05-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_05112023.htm
+Payrolls,2023-06-02T08:30:00-04:00,2023-06-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_06022023.htm
+CPI,2023-06-13T08:30:00-04:00,2023-06-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_06132023.htm
+PPI,2023-06-14T08:30:00-04:00,2023-06-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_06142023.htm
+FOMC statement,2023-06-14T14:00:00-04:00,2023-06-14T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm
+FOMC press conference,2023-06-14T14:30:00-04:00,2023-06-14T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-07-07T08:30:00-04:00,2023-07-07T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_07072023.htm
+CPI,2023-07-12T08:30:00-04:00,2023-07-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_07122023.htm
+PPI,2023-07-13T08:30:00-04:00,2023-07-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_07132023.htm
+FOMC statement,2023-07-26T14:00:00-04:00,2023-07-26T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm
+FOMC press conference,2023-07-26T14:30:00-04:00,2023-07-26T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-08-04T08:30:00-04:00,2023-08-04T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_08042023.htm
+CPI,2023-08-10T08:30:00-04:00,2023-08-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_08102023.htm
+PPI,2023-08-11T08:30:00-04:00,2023-08-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_08112023.htm
+Payrolls,2023-09-01T08:30:00-04:00,2023-09-01T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_09012023.htm
+CPI,2023-09-13T08:30:00-04:00,2023-09-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_09132023.htm
+PPI,2023-09-14T08:30:00-04:00,2023-09-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_09142023.htm
+FOMC statement,2023-09-20T14:00:00-04:00,2023-09-20T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm
+FOMC press conference,2023-09-20T14:30:00-04:00,2023-09-20T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-10-06T08:30:00-04:00,2023-10-06T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_10062023.htm
+PPI,2023-10-11T08:30:00-04:00,2023-10-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_10112023.htm
+CPI,2023-10-12T08:30:00-04:00,2023-10-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_10122023.htm
+FOMC statement,2023-11-01T14:00:00-04:00,2023-11-01T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm
+FOMC press conference,2023-11-01T14:30:00-04:00,2023-11-01T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2023-11-03T08:30:00-04:00,2023-11-03T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_11032023.htm
+CPI,2023-11-14T08:30:00-05:00,2023-11-14T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_11142023.htm
+PPI,2023-11-15T08:30:00-05:00,2023-11-15T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_11152023.htm
+Payrolls,2023-12-08T08:30:00-05:00,2023-12-08T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_12082023.htm
+CPI,2023-12-12T08:30:00-05:00,2023-12-12T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_12122023.htm
+PPI,2023-12-13T08:30:00-05:00,2023-12-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_12132023.htm
+FOMC statement,2023-12-13T14:00:00-05:00,2023-12-13T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm
+FOMC press conference,2023-12-13T14:30:00-05:00,2023-12-13T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2024-01-05T08:30:00-05:00,2024-01-05T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_01052024.htm
+CPI,2024-01-11T08:30:00-05:00,2024-01-11T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_01112024.htm
+PPI,2024-01-12T08:30:00-05:00,2024-01-12T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_01122024.htm
+FOMC statement,2024-01-31T14:00:00-05:00,2024-01-31T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm
+FOMC press conference,2024-01-31T14:30:00-05:00,2024-01-31T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2024-02-02T08:30:00-05:00,2024-02-02T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_02022024.htm
+CPI,2024-02-13T08:30:00-05:00,2024-02-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_02132024.htm
+PPI,2024-02-16T08:30:00-05:00,2024-02-16T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_02162024.htm
+Payrolls,2024-03-08T08:30:00-05:00,2024-03-08T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_03082024.htm
+CPI,2024-03-12T08:30:00-04:00,2024-03-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_03122024.htm
+PPI,2024-03-14T08:30:00-04:00,2024-03-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_03142024.htm
+FOMC statement,2024-03-20T14:00:00-04:00,2024-03-20T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm
+FOMC press conference,2024-03-20T14:30:00-04:00,2024-03-20T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2024-04-05T08:30:00-04:00,2024-04-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_04052024.htm
+CPI,2024-04-10T08:30:00-04:00,2024-04-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_04102024.htm
+PPI,2024-04-11T08:30:00-04:00,2024-04-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_04112024.htm
+FOMC statement,2024-05-01T14:00:00-04:00,2024-05-01T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm
+FOMC press conference,2024-05-01T14:30:00-04:00,2024-05-01T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2024-05-03T08:30:00-04:00,2024-05-03T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_05032024.htm
+PPI,2024-05-14T08:30:00-04:00,2024-05-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_05142024.htm
+CPI,2024-05-15T08:30:00-04:00,2024-05-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_05152024.htm
+Payrolls,2024-06-07T08:30:00-04:00,2024-06-07T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_06072024.htm
+CPI,2024-06-12T08:30:00-04:00,2024-06-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_06122024.htm
+FOMC statement,2024-06-12T14:00:00-04:00,2024-06-12T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm
+FOMC press conference,2024-06-12T14:30:00-04:00,2024-06-12T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+PPI,2024-06-13T08:30:00-04:00,2024-06-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_06132024.htm
+Payrolls,2024-07-05T08:30:00-04:00,2024-07-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_07052024.htm
+CPI,2024-07-11T08:30:00-04:00,2024-07-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_07112024.htm
+PPI,2024-07-12T08:30:00-04:00,2024-07-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_07122024.htm
+FOMC statement,2024-07-31T14:00:00-04:00,2024-07-31T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm
+FOMC press conference,2024-07-31T14:30:00-04:00,2024-07-31T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2024-08-02T08:30:00-04:00,2024-08-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_08022024.htm
+PPI,2024-08-13T08:30:00-04:00,2024-08-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_08132024.htm
+CPI,2024-08-14T08:30:00-04:00,2024-08-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_08142024.htm
+Payrolls,2024-09-06T08:30:00-04:00,2024-09-06T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_09062024.htm
+CPI,2024-09-11T08:30:00-04:00,2024-09-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_09112024.htm
+PPI,2024-09-12T08:30:00-04:00,2024-09-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_09122024.htm
+FOMC statement,2024-09-18T14:00:00-04:00,2024-09-18T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm
+FOMC press conference,2024-09-18T14:30:00-04:00,2024-09-18T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2024-10-04T08:30:00-04:00,2024-10-04T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_10042024.htm
+CPI,2024-10-10T08:30:00-04:00,2024-10-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_10102024.htm
+PPI,2024-10-11T08:30:00-04:00,2024-10-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_10112024.htm
+Payrolls,2024-11-01T08:30:00-04:00,2024-11-01T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_11012024.htm
+FOMC statement,2024-11-07T14:00:00-05:00,2024-11-07T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm
+FOMC press conference,2024-11-07T14:30:00-05:00,2024-11-07T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CPI,2024-11-13T08:30:00-05:00,2024-11-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_11132024.htm
+PPI,2024-11-14T08:30:00-05:00,2024-11-14T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_11142024.htm
+Payrolls,2024-12-06T08:30:00-05:00,2024-12-06T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_12062024.htm
+CPI,2024-12-11T08:30:00-05:00,2024-12-11T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_12112024.htm
+PPI,2024-12-12T08:30:00-05:00,2024-12-12T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_12122024.htm
+FOMC statement,2024-12-18T14:00:00-05:00,2024-12-18T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm
+FOMC press conference,2024-12-18T14:30:00-05:00,2024-12-18T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-01-10T08:30:00-05:00,2025-01-10T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_01102025.htm
+PPI,2025-01-14T08:30:00-05:00,2025-01-14T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_01142025.htm
+CPI,2025-01-15T08:30:00-05:00,2025-01-15T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_01152025.htm
+FOMC statement,2025-01-29T14:00:00-05:00,2025-01-29T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm
+FOMC press conference,2025-01-29T14:30:00-05:00,2025-01-29T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-02-07T08:30:00-05:00,2025-02-07T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_02072025.htm
+CPI,2025-02-12T08:30:00-05:00,2025-02-12T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_02122025.htm
+PPI,2025-02-13T08:30:00-05:00,2025-02-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_02132025.htm
+Payrolls,2025-03-07T08:30:00-05:00,2025-03-07T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_03072025.htm
+CPI,2025-03-12T08:30:00-04:00,2025-03-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_03122025.htm
+PPI,2025-03-13T08:30:00-04:00,2025-03-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_03132025.htm
+FOMC statement,2025-03-19T14:00:00-04:00,2025-03-19T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm
+FOMC press conference,2025-03-19T14:30:00-04:00,2025-03-19T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-04-04T08:30:00-04:00,2025-04-04T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_04042025.htm
+CPI,2025-04-10T08:30:00-04:00,2025-04-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_04102025.htm
+PPI,2025-04-11T08:30:00-04:00,2025-04-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_04112025.htm
+Payrolls,2025-05-02T08:30:00-04:00,2025-05-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_05022025.htm
+FOMC statement,2025-05-07T14:00:00-04:00,2025-05-07T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm
+FOMC press conference,2025-05-07T14:30:00-04:00,2025-05-07T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CPI,2025-05-13T08:30:00-04:00,2025-05-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_05132025.htm
+PPI,2025-05-15T08:30:00-04:00,2025-05-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_05152025.htm
+Payrolls,2025-06-06T08:30:00-04:00,2025-06-06T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_06062025.htm
+CPI,2025-06-11T08:30:00-04:00,2025-06-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_06112025.htm
+PPI,2025-06-12T08:30:00-04:00,2025-06-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_06122025.htm
+FOMC statement,2025-06-18T14:00:00-04:00,2025-06-18T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm
+FOMC press conference,2025-06-18T14:30:00-04:00,2025-06-18T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-07-03T08:30:00-04:00,2025-07-03T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_07032025.htm
+CPI,2025-07-15T08:30:00-04:00,2025-07-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_07152025.htm
+PPI,2025-07-16T08:30:00-04:00,2025-07-16T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_07162025.htm
+FOMC statement,2025-07-30T14:00:00-04:00,2025-07-30T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm
+FOMC press conference,2025-07-30T14:30:00-04:00,2025-07-30T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-08-01T08:30:00-04:00,2025-08-01T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_08012025.htm
+CPI,2025-08-12T08:30:00-04:00,2025-08-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_08122025.htm
+PPI,2025-08-14T08:30:00-04:00,2025-08-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_08142025.htm
+Payrolls,2025-09-05T08:30:00-04:00,2025-09-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_09052025.htm
+PPI,2025-09-10T08:30:00-04:00,2025-09-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_09102025.htm
+CPI,2025-09-11T08:30:00-04:00,2025-09-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_09112025.htm
+FOMC statement,2025-09-17T14:00:00-04:00,2025-09-17T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm
+FOMC press conference,2025-09-17T14:30:00-04:00,2025-09-17T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CPI,2025-10-24T08:30:00-04:00,2025-10-24T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_10242025.htm
+FOMC statement,2025-10-29T14:00:00-04:00,2025-10-29T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm
+FOMC press conference,2025-10-29T14:30:00-04:00,2025-10-29T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-11-20T08:30:00-05:00,2025-11-20T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_11202025.htm
+PPI,2025-11-25T08:30:00-05:00,2025-11-25T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_11252025.htm
+FOMC statement,2025-12-10T14:00:00-05:00,2025-12-10T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm
+FOMC press conference,2025-12-10T14:30:00-05:00,2025-12-10T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2025-12-16T08:30:00-05:00,2025-12-16T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_12162025.htm
+CPI,2025-12-18T08:30:00-05:00,2025-12-18T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_12182025.htm
+Payrolls,2026-01-09T08:30:00-05:00,2026-01-09T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_01092026.htm
+CPI,2026-01-13T08:30:00-05:00,2026-01-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_01132026.htm
+PPI,2026-01-14T08:30:00-05:00,2026-01-14T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_01142026.htm
+FOMC statement,2026-01-28T14:00:00-05:00,2026-01-28T19:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm
+FOMC press conference,2026-01-28T14:30:00-05:00,2026-01-28T19:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+PPI,2026-01-30T08:30:00-05:00,2026-01-30T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_01302026.htm
+Payrolls,2026-02-11T08:30:00-05:00,2026-02-11T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_02112026.htm
+CPI,2026-02-13T08:30:00-05:00,2026-02-13T13:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_02132026.htm
+PPI,2026-02-27T08:30:00-05:00,2026-02-27T13:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_02272026.htm
+Payrolls,2026-03-06T08:30:00-05:00,2026-03-06T13:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_03062026.htm
+CPI,2026-03-11T08:30:00-04:00,2026-03-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_03112026.htm
+PPI,2026-03-18T08:30:00-04:00,2026-03-18T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_03182026.htm
+FOMC statement,2026-03-18T14:00:00-04:00,2026-03-18T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm
+FOMC press conference,2026-03-18T14:30:00-04:00,2026-03-18T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2026-04-03T08:30:00-04:00,2026-04-03T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_04032026.htm
+CPI,2026-04-10T08:30:00-04:00,2026-04-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_04102026.htm
+PPI,2026-04-14T08:30:00-04:00,2026-04-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_04142026.htm
+FOMC statement,2026-04-29T14:00:00-04:00,2026-04-29T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm
+FOMC press conference,2026-04-29T14:30:00-04:00,2026-04-29T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2026-05-08T08:30:00-04:00,2026-05-08T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_05082026.htm
+CPI,2026-05-12T08:30:00-04:00,2026-05-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_05122026.htm
+PPI,2026-05-13T08:30:00-04:00,2026-05-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_05132026.htm
+Payrolls,2026-06-05T08:30:00-04:00,2026-06-05T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_06052026.htm
+CPI,2026-06-10T08:30:00-04:00,2026-06-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_06102026.htm
+PPI,2026-06-11T08:30:00-04:00,2026-06-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_06112026.htm
+FOMC statement,2026-06-17T14:00:00-04:00,2026-06-17T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm
+FOMC press conference,2026-06-17T14:30:00-04:00,2026-06-17T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2026-07-02T08:30:00-04:00,2026-07-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_07022026.htm
+CPI,2026-07-14T08:30:00-04:00,2026-07-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_07142026.htm
+PPI,2026-07-15T08:30:00-04:00,2026-07-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_07152026.htm
+FOMC statement,2026-07-29T14:00:00-04:00,2026-07-29T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm
+FOMC press conference,2026-07-29T14:30:00-04:00,2026-07-29T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2026-08-07T08:30:00-04:00,2026-08-07T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_08072026.htm
+CPI,2026-08-12T08:30:00-04:00,2026-08-12T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_08122026.htm
+PPI,2026-08-13T08:30:00-04:00,2026-08-13T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_08132026.htm
+Payrolls,2026-09-04T08:30:00-04:00,2026-09-04T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_09042026.htm
+PPI,2026-09-10T08:30:00-04:00,2026-09-10T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_09102026.htm
+CPI,2026-09-11T08:30:00-04:00,2026-09-11T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_09112026.htm
+FOMC statement,2026-09-16T14:00:00-04:00,2026-09-16T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+FOMC press conference,2026-09-16T14:30:00-04:00,2026-09-16T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Payrolls,2026-10-02T08:30:00-04:00,2026-10-02T12:30:00+00:00,https://www.bls.gov/news.release/archives/empsit_10022026.htm
+CPI,2026-10-14T08:30:00-04:00,2026-10-14T12:30:00+00:00,https://www.bls.gov/news.release/archives/cpi_10142026.htm
+PPI,2026-10-15T08:30:00-04:00,2026-10-15T12:30:00+00:00,https://www.bls.gov/news.release/archives/ppi_10152026.htm
+FOMC statement,2026-10-28T14:00:00-04:00,2026-10-28T18:00:00+00:00,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+FOMC press conference,2026-10-28T14:30:00-04:00,2026-10-28T18:30:00+00:00,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm

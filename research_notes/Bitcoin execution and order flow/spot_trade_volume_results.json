@@ -1,0 +1,787 @@
+{
+  "training_start_utc": "2026-10-04T00:00:00+00:00",
+  "validation_start_utc": "2026-11-06T00:00:00+00:00",
+  "holdout_start_utc": "2026-11-16T00:00:00+00:00",
+  "end_exclusive_utc": "2026-12-02T00:00:00+00:00",
+  "primary_lag_minutes": 9,
+  "primary_comparison": "flow_vs_quote_and_spot_price",
+  "minimum_estimated_edge_usd": 0.03,
+  "adverse_fill_stress_usd": 0.01,
+  "settlements": 5600,
+  "excluded_decisions": {
+    "outside_two_sided_quotes_12": 54
+  },
+  "lags": {
+    "5": {
+      "training_n": 3128,
+      "model_weights_standardized": {
+        "calibrated_quote": {
+          "intercept": -0.06316739789838119,
+          "quote_logit": 1.2255902744188236
+        },
+        "calibrated_quote_plus_flow": {
+          "intercept": -0.06290459775774002,
+          "quote_logit": 1.2676002416362226,
+          "flow_share_3m": -0.0667359244346066,
+          "flow_size_3m": -0.017862416867364225
+        },
+        "quote_and_spot_price": {
+          "intercept": -0.06320335321769929,
+          "quote_logit": 1.1555695545920959,
+          "strike_distance": 0.017882684850557964,
+          "recent_move": 0.08624356478226977,
+          "spot_volatility": 0.007059985395908635
+        },
+        "quote_and_spot_price_plus_flow": {
+          "intercept": -0.06285261653006789,
+          "quote_logit": 1.1702411117379836,
+          "strike_distance": 0.03978183926495607,
+          "recent_move": 0.14138387798821533,
+          "spot_volatility": 0.014473051088651358,
+          "flow_share_3m": -0.09962149829058833,
+          "flow_size_3m": -0.032245316799023475
+        }
+      },
+      "validation": {
+        "eligible_contracts": 952,
+        "days": 10,
+        "models": {
+          "midpoint": {
+            "brier": 0.18356919117647058,
+            "log_loss": 0.54427799237057,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote": {
+            "brier": 0.1832987342706239,
+            "log_loss": 0.5437456749563132,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote_plus_flow": {
+            "brier": 0.18300806483493332,
+            "log_loss": 0.5430768279329529,
+            "execution": {
+              "trades": 9,
+              "days": 4,
+              "wins": 4,
+              "mean_ask_usd": 0.45333333333333337,
+              "net_usd_per_trade": -0.025144444444444452,
+              "stressed_usd_per_trade": -0.03522222222222223,
+              "stressed_total_usd": -0.31700000000000006,
+              "stressed_cent_rounded_usd_per_trade": -0.03888888888888889,
+              "stressed_usd_per_trade_without_best_day": -0.17188571428571428,
+              "best_day_utc": "2026-11-07",
+              "best_day_stressed_total_usd": 0.8862,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.2909833333333333,
+                0.4763
+              ]
+            }
+          },
+          "quote_and_spot_price": {
+            "brier": 0.1829274402885021,
+            "log_loss": 0.5428762692497531,
+            "execution": {
+              "trades": 6,
+              "days": 5,
+              "wins": 3,
+              "mean_ask_usd": 0.48,
+              "net_usd_per_trade": 0.003066666666666662,
+              "stressed_usd_per_trade": -0.006949999999999974,
+              "stressed_total_usd": -0.04169999999999985,
+              "stressed_cent_rounded_usd_per_trade": -0.00999999999999999,
+              "stressed_usd_per_trade_without_best_day": -0.20449999999999996,
+              "best_day_utc": "2026-11-07",
+              "best_day_stressed_total_usd": 0.7763,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.43683333333333335,
+                0.29871111111111115
+              ]
+            }
+          },
+          "quote_and_spot_price_plus_flow": {
+            "brier": 0.18222121803134164,
+            "log_loss": 0.5412652082918422,
+            "execution": {
+              "trades": 70,
+              "days": 10,
+              "wins": 35,
+              "mean_ask_usd": 0.4338571428571429,
+              "net_usd_per_trade": 0.05049285714285715,
+              "stressed_usd_per_trade": 0.040408571428571426,
+              "stressed_total_usd": 2.8286,
+              "stressed_cent_rounded_usd_per_trade": 0.03628571428571429,
+              "stressed_usd_per_trade_without_best_day": -0.0015111111111111148,
+              "best_day_utc": "2026-11-12",
+              "best_day_stressed_total_usd": 2.9238,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.0504374338854984,
+                0.1594831739130434
+              ]
+            }
+          }
+        },
+        "paired_differences": {
+          "flow_vs_calibrated_quote": {
+            "brier_delta": -0.0002906694356906547,
+            "day_block_90_ci_brier_delta": [
+              -0.0010351475633342518,
+              0.0005295195885015001
+            ],
+            "stressed_delta_total_usd": -0.31700000000000017,
+            "stressed_delta_usd_per_eligible_contract": -0.0003329831932773111,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0031820833333333336,
+              0.002431827731092437
+            ]
+          },
+          "flow_vs_quote_and_spot_price": {
+            "brier_delta": -0.0007062222571604512,
+            "day_block_90_ci_brier_delta": [
+              -0.001726279483298778,
+              0.0003864431901956444
+            ],
+            "stressed_delta_total_usd": 2.8703,
+            "stressed_delta_usd_per_eligible_contract": 0.003015021008403361,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.003549421875,
+              0.010058702330508469
+            ]
+          }
+        }
+      },
+      "holdout": {
+        "eligible_contracts": 1520,
+        "days": 16,
+        "models": {
+          "midpoint": {
+            "brier": 0.19950318223684207,
+            "log_loss": 0.5801781781470756,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote": {
+            "brier": 0.1994528491150258,
+            "log_loss": 0.579719477846489,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote_plus_flow": {
+            "brier": 0.19910007523345696,
+            "log_loss": 0.57888581853655,
+            "execution": {
+              "trades": 6,
+              "days": 4,
+              "wins": 4,
+              "mean_ask_usd": 0.465,
+              "net_usd_per_trade": 0.18456666666666668,
+              "stressed_usd_per_trade": 0.17455,
+              "stressed_total_usd": 1.0473000000000001,
+              "stressed_cent_rounded_usd_per_trade": 0.17166666666666666,
+              "stressed_usd_per_trade_without_best_day": 0.10896000000000003,
+              "best_day_utc": "2026-12-01",
+              "best_day_stressed_total_usd": 0.5025,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                0.018075000000000008,
+                0.4875
+              ]
+            }
+          },
+          "quote_and_spot_price": {
+            "brier": 0.19996698304860425,
+            "log_loss": 0.5808132484530252,
+            "execution": {
+              "trades": 3,
+              "days": 2,
+              "wins": 0,
+              "mean_ask_usd": 0.39666666666666667,
+              "net_usd_per_trade": -0.4122333333333333,
+              "stressed_usd_per_trade": -0.4223666666666666,
+              "stressed_total_usd": -1.2671,
+              "stressed_cent_rounded_usd_per_trade": -0.4266666666666667,
+              "stressed_usd_per_trade_without_best_day": -0.5175,
+              "best_day_utc": "2026-11-28",
+              "best_day_stressed_total_usd": -0.2321,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.5175,
+                -0.2321
+              ]
+            }
+          },
+          "quote_and_spot_price_plus_flow": {
+            "brier": 0.19983943050833772,
+            "log_loss": 0.5804617365774256,
+            "execution": {
+              "trades": 99,
+              "days": 16,
+              "wins": 47,
+              "mean_ask_usd": 0.4872727272727273,
+              "net_usd_per_trade": -0.028279797979797985,
+              "stressed_usd_per_trade": -0.038282828282828286,
+              "stressed_total_usd": -3.7900000000000005,
+              "stressed_cent_rounded_usd_per_trade": -0.04232323232323231,
+              "stressed_usd_per_trade_without_best_day": -0.06728210526315791,
+              "best_day_utc": "2026-11-22",
+              "best_day_stressed_total_usd": 2.6018,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.11058485740740741,
+                0.04127251123595502
+              ]
+            }
+          }
+        },
+        "paired_differences": {
+          "flow_vs_calibrated_quote": {
+            "brier_delta": -0.0003527738815688294,
+            "day_block_90_ci_brier_delta": [
+              -0.0008017484807390195,
+              0.00012027035906362074
+            ],
+            "stressed_delta_total_usd": 1.0473,
+            "stressed_delta_usd_per_eligible_contract": 0.0006890131578947368,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              4.731675392670159e-05,
+              0.0013917989417989419
+            ]
+          },
+          "flow_vs_quote_and_spot_price": {
+            "brier_delta": -0.0001275525402665955,
+            "day_block_90_ci_brier_delta": [
+              -0.0009390033096006724,
+              0.0007237197874388676
+            ],
+            "stressed_delta_total_usd": -2.5229,
+            "stressed_delta_usd_per_eligible_contract": -0.0016598026315789473,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.006293022486772487,
+              0.0031540681880482444
+            ]
+          }
+        }
+      }
+    },
+    "9": {
+      "training_n": 3128,
+      "model_weights_standardized": {
+        "calibrated_quote": {
+          "intercept": -0.07339283237251067,
+          "quote_logit": 1.9744176977000132
+        },
+        "calibrated_quote_plus_flow": {
+          "intercept": -0.07335303300637257,
+          "quote_logit": 1.9514542905202372,
+          "flow_share_3m": 0.008957361185711695,
+          "flow_size_3m": 0.06463690436199933
+        },
+        "quote_and_spot_price": {
+          "intercept": -0.07429247605407044,
+          "quote_logit": 1.9188457605236793,
+          "strike_distance": 0.049032444703597564,
+          "recent_move": 0.05549137502484342,
+          "spot_volatility": 0.019657520418185474
+        },
+        "quote_and_spot_price_plus_flow": {
+          "intercept": -0.07394164455040345,
+          "quote_logit": 1.919247211185938,
+          "strike_distance": 0.03634590240259594,
+          "recent_move": 0.035954556760758635,
+          "spot_volatility": 0.014049922568953542,
+          "flow_share_3m": -0.006118927726099405,
+          "flow_size_3m": 0.060189974380179964
+        }
+      },
+      "validation": {
+        "eligible_contracts": 952,
+        "days": 10,
+        "models": {
+          "midpoint": {
+            "brier": 0.14041856591386553,
+            "log_loss": 0.43137339836839106,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote": {
+            "brier": 0.14049091296239577,
+            "log_loss": 0.4314711792781841,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote_plus_flow": {
+            "brier": 0.1409360271927936,
+            "log_loss": 0.43271493365148755,
+            "execution": {
+              "trades": 11,
+              "days": 7,
+              "wins": 4,
+              "mean_ask_usd": 0.4290909090909091,
+              "net_usd_per_trade": -0.07989090909090907,
+              "stressed_usd_per_trade": -0.08999999999999998,
+              "stressed_total_usd": -0.9899999999999999,
+              "stressed_cent_rounded_usd_per_trade": -0.09454545454545454,
+              "stressed_usd_per_trade_without_best_day": -0.15225999999999998,
+              "best_day_utc": "2026-11-09",
+              "best_day_stressed_total_usd": 0.5326,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.27051111111111115,
+                0.11778
+              ]
+            }
+          },
+          "quote_and_spot_price": {
+            "brier": 0.14094611939740723,
+            "log_loss": 0.4324369452915867,
+            "execution": {
+              "trades": 1,
+              "days": 1,
+              "wins": 1,
+              "mean_ask_usd": 0.44,
+              "net_usd_per_trade": 0.5427,
+              "stressed_usd_per_trade": 0.5326,
+              "stressed_total_usd": 0.5326,
+              "stressed_cent_rounded_usd_per_trade": 0.53,
+              "stressed_usd_per_trade_without_best_day": null,
+              "best_day_utc": "2026-11-15",
+              "best_day_stressed_total_usd": 0.5326,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                0.5326,
+                0.5326
+              ]
+            }
+          },
+          "quote_and_spot_price_plus_flow": {
+            "brier": 0.14109777915427701,
+            "log_loss": 0.43305844089960405,
+            "execution": {
+              "trades": 9,
+              "days": 7,
+              "wins": 4,
+              "mean_ask_usd": 0.4266666666666666,
+              "net_usd_per_trade": 0.0028,
+              "stressed_usd_per_trade": -0.00731111111111112,
+              "stressed_total_usd": -0.06580000000000008,
+              "stressed_cent_rounded_usd_per_trade": -0.012222222222222233,
+              "stressed_usd_per_trade_without_best_day": -0.1193142857142857,
+              "best_day_utc": "2026-11-15",
+              "best_day_stressed_total_usd": 0.7694,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.2653516071428571,
+                0.209
+              ]
+            }
+          }
+        },
+        "paired_differences": {
+          "flow_vs_calibrated_quote": {
+            "brier_delta": 0.00044511423039782916,
+            "day_block_90_ci_brier_delta": [
+              6.60831706109317e-05,
+              0.0008197910087610307
+            ],
+            "stressed_delta_total_usd": -0.9900000000000001,
+            "stressed_delta_usd_per_eligible_contract": -0.0010399159663865547,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0031752508827683616,
+              0.001125
+            ]
+          },
+          "flow_vs_quote_and_spot_price": {
+            "brier_delta": 0.00015165975686980222,
+            "day_block_90_ci_brier_delta": [
+              -0.00013673943923113807,
+              0.00041433749266639214
+            ],
+            "stressed_delta_total_usd": -0.5984,
+            "stressed_delta_usd_per_eligible_contract": -0.0006285714285714286,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0022697478991596637,
+              0.0010478813559322033
+            ]
+          }
+        }
+      },
+      "holdout": {
+        "eligible_contracts": 1520,
+        "days": 16,
+        "models": {
+          "midpoint": {
+            "brier": 0.13729922565789474,
+            "log_loss": 0.4248143148561212,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote": {
+            "brier": 0.1375340409258721,
+            "log_loss": 0.4257089422373857,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote_plus_flow": {
+            "brier": 0.13769414397726149,
+            "log_loss": 0.4262297078231738,
+            "execution": {
+              "trades": 12,
+              "days": 9,
+              "wins": 4,
+              "mean_ask_usd": 0.3741666666666667,
+              "net_usd_per_trade": -0.055033333333333344,
+              "stressed_usd_per_trade": -0.06521666666666666,
+              "stressed_total_usd": -0.7826,
+              "stressed_cent_rounded_usd_per_trade": -0.07,
+              "stressed_usd_per_trade_without_best_day": -0.14095454545454544,
+              "best_day_utc": "2026-11-20",
+              "best_day_stressed_total_usd": 0.7679,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.27114380681818184,
+                0.1543505
+              ]
+            }
+          },
+          "quote_and_spot_price": {
+            "brier": 0.13749852750911984,
+            "log_loss": 0.4253367459320358,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "quote_and_spot_price_plus_flow": {
+            "brier": 0.13764793763085187,
+            "log_loss": 0.4258802029029525,
+            "execution": {
+              "trades": 9,
+              "days": 6,
+              "wins": 4,
+              "mean_ask_usd": 0.3844444444444444,
+              "net_usd_per_trade": 0.046066666666666645,
+              "stressed_usd_per_trade": 0.035899999999999994,
+              "stressed_total_usd": 0.32309999999999994,
+              "stressed_cent_rounded_usd_per_trade": 0.031111111111111114,
+              "stressed_usd_per_trade_without_best_day": -0.0556,
+              "best_day_utc": "2026-11-20",
+              "best_day_stressed_total_usd": 0.7679,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.21514000000000003,
+                0.34186
+              ]
+            }
+          }
+        },
+        "paired_differences": {
+          "flow_vs_calibrated_quote": {
+            "brier_delta": 0.0001601030513893767,
+            "day_block_90_ci_brier_delta": [
+              -0.0001326326149898398,
+              0.00046220817779891684
+            ],
+            "stressed_delta_total_usd": -0.7826,
+            "stressed_delta_usd_per_eligible_contract": -0.0005148684210526316,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.002057401315789473,
+              0.0011084149214659665
+            ]
+          },
+          "flow_vs_quote_and_spot_price": {
+            "brier_delta": 0.00014941012173202363,
+            "day_block_90_ci_brier_delta": [
+              -6.936996737569045e-05,
+              0.00036311008500901067
+            ],
+            "stressed_delta_total_usd": 0.32310000000000005,
+            "stressed_delta_usd_per_eligible_contract": 0.00021256578947368424,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0011959277691900622,
+              0.0016503782858856878
+            ]
+          }
+        }
+      }
+    },
+    "12": {
+      "training_n": 3103,
+      "model_weights_standardized": {
+        "calibrated_quote": {
+          "intercept": -0.05784315354434764,
+          "quote_logit": 3.040870153385616
+        },
+        "calibrated_quote_plus_flow": {
+          "intercept": -0.058118310923187415,
+          "quote_logit": 3.0342637623607565,
+          "flow_share_3m": 0.07406380994605685,
+          "flow_size_3m": -0.062026987997449025
+        },
+        "quote_and_spot_price": {
+          "intercept": -0.06012040965123943,
+          "quote_logit": 2.9361206796493793,
+          "strike_distance": 0.11906289338788817,
+          "recent_move": 0.10307545169403723,
+          "spot_volatility": 0.05434632556246897
+        },
+        "quote_and_spot_price_plus_flow": {
+          "intercept": -0.060215368020065385,
+          "quote_logit": 2.9384195209427113,
+          "strike_distance": 0.1253673284983272,
+          "recent_move": 0.12320435119797536,
+          "spot_volatility": 0.058112060200770754,
+          "flow_share_3m": 0.021189826413808906,
+          "flow_size_3m": -0.07305949021773417
+        }
+      },
+      "validation": {
+        "eligible_contracts": 944,
+        "days": 10,
+        "models": {
+          "midpoint": {
+            "brier": 0.08907595762711865,
+            "log_loss": 0.293222295908272,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote": {
+            "brier": 0.08952124829869869,
+            "log_loss": 0.29412936638305953,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote_plus_flow": {
+            "brier": 0.08965083053423502,
+            "log_loss": 0.294338036055379,
+            "execution": {
+              "trades": 1,
+              "days": 1,
+              "wins": 0,
+              "mean_ask_usd": 0.15,
+              "net_usd_per_trade": -0.159,
+              "stressed_usd_per_trade": -0.1695,
+              "stressed_total_usd": -0.1695,
+              "stressed_cent_rounded_usd_per_trade": -0.17,
+              "stressed_usd_per_trade_without_best_day": null,
+              "best_day_utc": "2026-11-08",
+              "best_day_stressed_total_usd": -0.1695,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.1695,
+                -0.1695
+              ]
+            }
+          },
+          "quote_and_spot_price": {
+            "brier": 0.08983251251407612,
+            "log_loss": 0.29377610754839295,
+            "execution": {
+              "trades": 25,
+              "days": 9,
+              "wins": 5,
+              "mean_ask_usd": 0.25079999999999997,
+              "net_usd_per_trade": -0.063416,
+              "stressed_usd_per_trade": -0.073748,
+              "stressed_total_usd": -1.8437,
+              "stressed_cent_rounded_usd_per_trade": -0.07800000000000001,
+              "stressed_usd_per_trade_without_best_day": -0.17712857142857144,
+              "best_day_utc": "2026-11-09",
+              "best_day_stressed_total_usd": 1.8760000000000001,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.22342134920634923,
+                0.11868750000000003
+              ]
+            }
+          },
+          "quote_and_spot_price_plus_flow": {
+            "brier": 0.08996033604186082,
+            "log_loss": 0.2941907487067496,
+            "execution": {
+              "trades": 38,
+              "days": 10,
+              "wins": 8,
+              "mean_ask_usd": 0.27605263157894744,
+              "net_usd_per_trade": -0.07846052631578948,
+              "stressed_usd_per_trade": -0.08876315789473684,
+              "stressed_total_usd": -3.3729999999999998,
+              "stressed_cent_rounded_usd_per_trade": -0.09289473684210528,
+              "stressed_usd_per_trade_without_best_day": -0.18076363636363635,
+              "best_day_utc": "2026-11-09",
+              "best_day_stressed_total_usd": 2.5922,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.22844007142857142,
+                0.08555434782608697
+              ]
+            }
+          }
+        },
+        "paired_differences": {
+          "flow_vs_calibrated_quote": {
+            "brier_delta": 0.0001295822355363295,
+            "day_block_90_ci_brier_delta": [
+              -0.00011538656103855575,
+              0.0003857349718582137
+            ],
+            "stressed_delta_total_usd": -0.1695,
+            "stressed_delta_usd_per_eligible_contract": -0.00017955508474576273,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0005335781741867787,
+              0.0
+            ]
+          },
+          "flow_vs_quote_and_spot_price": {
+            "brier_delta": 0.0001278235277847121,
+            "day_block_90_ci_brier_delta": [
+              -2.9148495670871125e-05,
+              0.0002649395805069813
+            ],
+            "stressed_delta_total_usd": -1.5292999999999999,
+            "stressed_delta_usd_per_eligible_contract": -0.001620021186440678,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0037064672651076387,
+              0.0007044801967911432
+            ]
+          }
+        }
+      },
+      "holdout": {
+        "eligible_contracts": 1499,
+        "days": 16,
+        "models": {
+          "midpoint": {
+            "brier": 0.09232051100733822,
+            "log_loss": 0.2897567457674091,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote": {
+            "brier": 0.0923709413146008,
+            "log_loss": 0.2917475190196449,
+            "execution": {
+              "trades": 0,
+              "days": 0,
+              "stressed_total_usd": 0.0
+            }
+          },
+          "calibrated_quote_plus_flow": {
+            "brier": 0.09261465736310388,
+            "log_loss": 0.29252371321717374,
+            "execution": {
+              "trades": 1,
+              "days": 1,
+              "wins": 0,
+              "mean_ask_usd": 0.4,
+              "net_usd_per_trade": -0.4168,
+              "stressed_usd_per_trade": -0.427,
+              "stressed_total_usd": -0.427,
+              "stressed_cent_rounded_usd_per_trade": -0.43,
+              "stressed_usd_per_trade_without_best_day": null,
+              "best_day_utc": "2026-11-17",
+              "best_day_stressed_total_usd": -0.427,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.427,
+                -0.427
+              ]
+            }
+          },
+          "quote_and_spot_price": {
+            "brier": 0.0929793867009598,
+            "log_loss": 0.2933915977488941,
+            "execution": {
+              "trades": 37,
+              "days": 16,
+              "wins": 11,
+              "mean_ask_usd": 0.26081081081081076,
+              "net_usd_per_trade": 0.023940540540540536,
+              "stressed_usd_per_trade": 0.01361891891891891,
+              "stressed_total_usd": 0.5038999999999997,
+              "stressed_cent_rounded_usd_per_trade": 0.008648648648648644,
+              "stressed_usd_per_trade_without_best_day": -0.015994117647058815,
+              "best_day_utc": "2026-11-19",
+              "best_day_stressed_total_usd": 1.0476999999999999,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.07974612837837836,
+                0.10435718749999998
+              ]
+            }
+          },
+          "quote_and_spot_price_plus_flow": {
+            "brier": 0.0931309152801164,
+            "log_loss": 0.2936858588483085,
+            "execution": {
+              "trades": 55,
+              "days": 16,
+              "wins": 15,
+              "mean_ask_usd": 0.2701818181818182,
+              "net_usd_per_trade": -0.01026727272727274,
+              "stressed_usd_per_trade": -0.020579999999999998,
+              "stressed_total_usd": -1.1319,
+              "stressed_cent_rounded_usd_per_trade": -0.025272727272727284,
+              "stressed_usd_per_trade_without_best_day": -0.038891999999999996,
+              "best_day_utc": "2026-11-23",
+              "best_day_stressed_total_usd": 0.8127,
+              "day_block_90_ci_stressed_usd_per_trade": [
+                -0.09539740058670144,
+                0.051650623381428014
+              ]
+            }
+          }
+        },
+        "paired_differences": {
+          "flow_vs_calibrated_quote": {
+            "brier_delta": 0.00024371604850308718,
+            "day_block_90_ci_brier_delta": [
+              0.0001030082770881089,
+              0.00037873317858820154
+            ],
+            "stressed_delta_total_usd": -0.427,
+            "stressed_delta_usd_per_eligible_contract": -0.0002848565710473649,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0008545697131420946,
+              0.0
+            ]
+          },
+          "flow_vs_quote_and_spot_price": {
+            "brier_delta": 0.00015152857915659977,
+            "day_block_90_ci_brier_delta": [
+              -2.082954621189011e-05,
+              0.0003132464775812149
+            ],
+            "stressed_delta_total_usd": -1.6358000000000001,
+            "stressed_delta_usd_per_eligible_contract": -0.0010912608405603736,
+            "day_block_90_ci_stressed_delta_usd_per_eligible_contract": [
+              -0.0027258902378319936,
+              0.0006056035223482319
+            ]
+          }
+        }
+      }
+    }
+  }
+}

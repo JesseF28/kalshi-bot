@@ -1,0 +1,13 @@
+{
+  "name": "Failed range sweep",
+  "signal": "failed_range_sweep",
+  "entry_minute": 9,
+  "min_ask_dollars": "0.10",
+  "max_ask_dollars": "0.60",
+  "slippage_cents": "0",
+  "max_contracts": 250,
+  "wide_quote_contracts": 125,
+  "size_down_spread_cents": "2",
+  "max_entry_dollars": "250.00",
+  "max_open_exposure_dollars": "500.00"
+}

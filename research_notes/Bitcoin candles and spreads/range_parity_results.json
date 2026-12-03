@@ -1,0 +1,765 @@
+{
+  "start_utc": "2026-10-04T00:00:00+00:00",
+  "holdout_utc": "2026-11-16T00:00:00+00:00",
+  "end_utc_exclusive": "2026-12-02T00:00:00+00:00",
+  "active_threshold_bp": 40.09746801320947,
+  "quiet_threshold_bp": 5.42,
+  "quiet_limit": "first qualifying UTC hour per day",
+  "minute_after_anchor": 1,
+  "coverage": {
+    "covered": 106,
+    "no_unique_containing_bin": 1
+  },
+  "observed_range_expiration_precision": {
+    "cents": 106
+  },
+  "active": {
+    "validation": {
+      "eligible": 29,
+      "status": {
+        "covered": 29
+      },
+      "pair_status": {
+        "matched": 29
+      },
+      "median_bin_width_usd": 100.00000000000524,
+      "cheaper_on_exact_pairs": {
+        "direct": 29
+      },
+      "routes": {
+        "direct": {
+          "n": 29,
+          "days": 15,
+          "avg_effective_debit": 0.9352206896551722,
+          "avg_cash_debit": 0.9352206896551722,
+          "avg_effective_payout": 1.0,
+          "avg_net": 0.06477931034482759,
+          "sum_net": 1.8786,
+          "avg_net_plus_one_cent_per_leg": 0.0547793103448276,
+          "net_stress_wo_best_day": 0.05420434782608697,
+          "profitable_quotes": 29,
+          "profitable_stressed_quotes": 29,
+          "minimum_effective_debit": 0.8874,
+          "90pct_day_block_ci_after_stress": [
+            0.048700000000000014,
+            0.06170000000000001
+          ]
+        },
+        "threshold_pair": {
+          "n": 29,
+          "days": 15,
+          "avg_effective_debit": 0.968703448275862,
+          "avg_cash_debit": 0.968703448275862,
+          "avg_effective_payout": 1.0,
+          "avg_net": 0.03129655172413798,
+          "sum_net": 0.9076000000000014,
+          "avg_net_plus_one_cent_per_leg": 0.011296551724137977,
+          "net_stress_wo_best_day": 0.00914074074074079,
+          "profitable_quotes": 28,
+          "profitable_stressed_quotes": 21,
+          "minimum_effective_debit": 0.9246,
+          "90pct_day_block_ci_after_stress": [
+            0.00593442528735637,
+            0.018558733133433328
+          ]
+        },
+        "cheaper_matched": {
+          "n": 29,
+          "days": 15,
+          "avg_effective_debit": 0.9352206896551722,
+          "avg_cash_debit": 0.9352206896551722,
+          "avg_effective_payout": 1.0,
+          "avg_net": 0.06477931034482759,
+          "sum_net": 1.8786,
+          "avg_net_plus_one_cent_per_leg": 0.0547793103448276,
+          "net_stress_wo_best_day": 0.05420434782608697,
+          "profitable_quotes": 29,
+          "profitable_stressed_quotes": 29,
+          "minimum_effective_debit": 0.8874,
+          "90pct_day_block_ci_after_stress": [
+            0.048700000000000014,
+            0.06170000000000001
+          ]
+        },
+        "direct_matched": {
+          "n": 29,
+          "days": 15,
+          "avg_effective_debit": 0.9352206896551722,
+          "avg_cash_debit": 0.9352206896551722,
+          "avg_effective_payout": 1.0,
+          "avg_net": 0.06477931034482759,
+          "sum_net": 1.8786,
+          "avg_net_plus_one_cent_per_leg": 0.0547793103448276,
+          "net_stress_wo_best_day": 0.05420434782608697,
+          "profitable_quotes": 29,
+          "profitable_stressed_quotes": 29,
+          "minimum_effective_debit": 0.8874,
+          "90pct_day_block_ci_after_stress": [
+            0.048700000000000014,
+            0.06170000000000001
+          ]
+        },
+        "parity_yes_and_tails": {
+          "n": 29,
+          "days": 15,
+          "avg_effective_debit": 1.0724724137931034,
+          "avg_cash_debit": 1.0724724137931034,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.07247241379310342,
+          "sum_net": -2.1016999999999992,
+          "avg_net_plus_one_cent_per_leg": -0.10247241379310341,
+          "net_stress_wo_best_day": -0.1026071428571428,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0574,
+          "90pct_day_block_ci_after_stress": [
+            -0.10635200869565214,
+            -0.09923013403263399
+          ]
+        },
+        "parity_no_and_inside": {
+          "n": 29,
+          "days": 15,
+          "avg_effective_debit": 1.0565758620689656,
+          "avg_cash_debit": 2.056575862068965,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.05657586206896545,
+          "sum_net": -1.640699999999998,
+          "avg_net_plus_one_cent_per_leg": -0.0865758620689654,
+          "net_stress_wo_best_day": -0.08723928571428562,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0282,
+          "90pct_day_block_ci_after_stress": [
+            -0.09128415483870961,
+            -0.0825749642857142
+          ]
+        }
+      }
+    },
+    "holdout": {
+      "eligible": 35,
+      "status": {
+        "covered": 35
+      },
+      "pair_status": {
+        "matched": 35
+      },
+      "median_bin_width_usd": 99.99999999999797,
+      "cheaper_on_exact_pairs": {
+        "direct": 34,
+        "two_leg": 1
+      },
+      "routes": {
+        "direct": {
+          "n": 35,
+          "days": 14,
+          "avg_effective_debit": 0.923522857142857,
+          "avg_cash_debit": 0.923522857142857,
+          "avg_effective_payout": 0.8,
+          "avg_net": -0.12352285714285713,
+          "sum_net": -4.3233,
+          "avg_net_plus_one_cent_per_leg": -0.13352285714285714,
+          "net_stress_wo_best_day": -0.16596999999999998,
+          "profitable_quotes": 28,
+          "profitable_stressed_quotes": 27,
+          "minimum_effective_debit": 0.8685,
+          "90pct_day_block_ci_after_stress": [
+            -0.24953701612903226,
+            -0.017639349206349436
+          ]
+        },
+        "threshold_pair": {
+          "n": 35,
+          "days": 14,
+          "avg_effective_debit": 0.9611257142857141,
+          "avg_cash_debit": 0.9611257142857141,
+          "avg_effective_payout": 0.8,
+          "avg_net": -0.16112571428571426,
+          "sum_net": -5.639399999999999,
+          "avg_net_plus_one_cent_per_leg": -0.18112571428571425,
+          "net_stress_wo_best_day": -0.20089374999999998,
+          "profitable_quotes": 26,
+          "profitable_stressed_quotes": 20,
+          "minimum_effective_debit": 0.9198999999999999,
+          "90pct_day_block_ci_after_stress": [
+            -0.29555954887218044,
+            -0.06849075980392155
+          ]
+        },
+        "cheaper_matched": {
+          "n": 35,
+          "days": 14,
+          "avg_effective_debit": 0.9234342857142858,
+          "avg_cash_debit": 0.9234342857142858,
+          "avg_effective_payout": 0.8,
+          "avg_net": -0.1234342857142857,
+          "sum_net": -4.3202,
+          "avg_net_plus_one_cent_per_leg": -0.13371999999999998,
+          "net_stress_wo_best_day": -0.16619999999999996,
+          "profitable_quotes": 28,
+          "profitable_stressed_quotes": 27,
+          "minimum_effective_debit": 0.8685,
+          "90pct_day_block_ci_after_stress": [
+            -0.24981852941176466,
+            -0.017640138888889108
+          ]
+        },
+        "direct_matched": {
+          "n": 35,
+          "days": 14,
+          "avg_effective_debit": 0.923522857142857,
+          "avg_cash_debit": 0.923522857142857,
+          "avg_effective_payout": 0.8,
+          "avg_net": -0.12352285714285713,
+          "sum_net": -4.3233,
+          "avg_net_plus_one_cent_per_leg": -0.13352285714285714,
+          "net_stress_wo_best_day": -0.16596999999999998,
+          "profitable_quotes": 28,
+          "profitable_stressed_quotes": 27,
+          "minimum_effective_debit": 0.8685,
+          "90pct_day_block_ci_after_stress": [
+            -0.24953701612903226,
+            -0.017639349206349436
+          ]
+        },
+        "parity_yes_and_tails": {
+          "n": 35,
+          "days": 14,
+          "avg_effective_debit": 1.068925714285714,
+          "avg_cash_debit": 1.068925714285714,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.06892571428571431,
+          "sum_net": -2.4124000000000008,
+          "avg_net_plus_one_cent_per_leg": -0.09892571428571428,
+          "net_stress_wo_best_day": -0.09919117647058824,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0399,
+          "90pct_day_block_ci_after_stress": [
+            -0.10594528417818744,
+            -0.09399016027874567
+          ]
+        },
+        "parity_no_and_inside": {
+          "n": 35,
+          "days": 14,
+          "avg_effective_debit": 1.0493914285714285,
+          "avg_cash_debit": 2.049391428571428,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.04939142857142856,
+          "sum_net": -1.7286999999999995,
+          "avg_net_plus_one_cent_per_leg": -0.07939142857142854,
+          "net_stress_wo_best_day": -0.07968529411764702,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0211000000000001,
+          "90pct_day_block_ci_after_stress": [
+            -0.08479788888888885,
+            -0.07227653846153838
+          ]
+        }
+      }
+    },
+    "total": {
+      "eligible": 64,
+      "status": {
+        "covered": 64
+      },
+      "pair_status": {
+        "matched": 64
+      },
+      "median_bin_width_usd": 99.99999999999797,
+      "cheaper_on_exact_pairs": {
+        "direct": 63,
+        "two_leg": 1
+      },
+      "routes": {
+        "direct": {
+          "n": 64,
+          "days": 29,
+          "avg_effective_debit": 0.9288234375,
+          "avg_cash_debit": 0.9288234375,
+          "avg_effective_payout": 0.890625,
+          "avg_net": -0.03819843749999999,
+          "sum_net": -2.444699999999999,
+          "avg_net_plus_one_cent_per_leg": -0.048198437499999996,
+          "net_stress_wo_best_day": -0.05907931034482758,
+          "profitable_quotes": 57,
+          "profitable_stressed_quotes": 56,
+          "minimum_effective_debit": 0.8685,
+          "90pct_day_block_ci_after_stress": [
+            -0.12226100147120637,
+            0.02172918367346939
+          ]
+        },
+        "threshold_pair": {
+          "n": 64,
+          "days": 29,
+          "avg_effective_debit": 0.9645593749999999,
+          "avg_cash_debit": 0.9645593749999999,
+          "avg_effective_payout": 0.890625,
+          "avg_net": -0.07393437499999997,
+          "sum_net": -4.731799999999998,
+          "avg_net_plus_one_cent_per_leg": -0.09393437499999996,
+          "net_stress_wo_best_day": -0.1000163934426229,
+          "profitable_quotes": 54,
+          "profitable_stressed_quotes": 41,
+          "minimum_effective_debit": 0.9198999999999999,
+          "90pct_day_block_ci_after_stress": [
+            -0.1668662676056338,
+            -0.02521517468805702
+          ]
+        },
+        "cheaper_matched": {
+          "n": 64,
+          "days": 29,
+          "avg_effective_debit": 0.9287749999999999,
+          "avg_cash_debit": 0.9287749999999999,
+          "avg_effective_payout": 0.890625,
+          "avg_net": -0.03814999999999999,
+          "sum_net": -2.4415999999999993,
+          "avg_net_plus_one_cent_per_leg": -0.048306249999999995,
+          "net_stress_wo_best_day": -0.05919827586206896,
+          "profitable_quotes": 57,
+          "profitable_stressed_quotes": 56,
+          "minimum_effective_debit": 0.8685,
+          "90pct_day_block_ci_after_stress": [
+            -0.1224868775614754,
+            0.02172918367346939
+          ]
+        },
+        "direct_matched": {
+          "n": 64,
+          "days": 29,
+          "avg_effective_debit": 0.9288234375,
+          "avg_cash_debit": 0.9288234375,
+          "avg_effective_payout": 0.890625,
+          "avg_net": -0.03819843749999999,
+          "sum_net": -2.444699999999999,
+          "avg_net_plus_one_cent_per_leg": -0.048198437499999996,
+          "net_stress_wo_best_day": -0.05907931034482758,
+          "profitable_quotes": 57,
+          "profitable_stressed_quotes": 56,
+          "minimum_effective_debit": 0.8685,
+          "90pct_day_block_ci_after_stress": [
+            -0.12226100147120637,
+            0.02172918367346939
+          ]
+        },
+        "parity_yes_and_tails": {
+          "n": 64,
+          "days": 29,
+          "avg_effective_debit": 1.0705328125,
+          "avg_cash_debit": 1.0705328125,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.0705328125,
+          "sum_net": -4.5141,
+          "avg_net_plus_one_cent_per_leg": -0.10053281250000001,
+          "net_stress_wo_best_day": -0.1007015873015873,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0399,
+          "90pct_day_block_ci_after_stress": [
+            -0.10458449590882524,
+            -0.09712327193631988
+          ]
+        },
+        "parity_no_and_inside": {
+          "n": 64,
+          "days": 29,
+          "avg_effective_debit": 1.052646875,
+          "avg_cash_debit": 2.0526468749999998,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.05264687499999996,
+          "sum_net": -3.3693999999999975,
+          "avg_net_plus_one_cent_per_leg": -0.08264687499999998,
+          "net_stress_wo_best_day": -0.08287936507936507,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0211000000000001,
+          "90pct_day_block_ci_after_stress": [
+            -0.08626612402152636,
+            -0.0786749801587301
+          ]
+        }
+      }
+    }
+  },
+  "quiet": {
+    "validation": {
+      "eligible": 36,
+      "status": {
+        "covered": 35,
+        "no_unique_containing_bin": 1
+      },
+      "pair_status": {
+        "matched": 35
+      },
+      "median_bin_width_usd": 100.00000000000524,
+      "cheaper_on_exact_pairs": {
+        "two_leg": 18,
+        "direct": 17
+      },
+      "routes": {
+        "direct": {
+          "n": 35,
+          "days": 27,
+          "avg_effective_debit": 0.2277914285714286,
+          "avg_cash_debit": 0.2277914285714286,
+          "avg_effective_payout": 0.22857142857142856,
+          "avg_net": 0.0007799999999999998,
+          "sum_net": 0.02729999999999999,
+          "avg_net_plus_one_cent_per_leg": -0.00922000000000001,
+          "net_stress_wo_best_day": -0.03486176470588237,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.1063,
+          "90pct_day_block_ci_after_stress": [
+            -0.1095667948717949,
+            0.0976953386809268
+          ]
+        },
+        "threshold_pair": {
+          "n": 35,
+          "days": 27,
+          "avg_effective_debit": 0.22825142857142858,
+          "avg_cash_debit": 1.2282514285714285,
+          "avg_effective_payout": 0.22857142857142856,
+          "avg_net": 0.0003200000000000092,
+          "sum_net": 0.01120000000000032,
+          "avg_net_plus_one_cent_per_leg": -0.01968000000000001,
+          "net_stress_wo_best_day": -0.04427352941176471,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.13539999999999996,
+          "90pct_day_block_ci_after_stress": [
+            -0.12038767502612326,
+            0.08816616755793223
+          ]
+        },
+        "cheaper_matched": {
+          "n": 35,
+          "days": 27,
+          "avg_effective_debit": 0.21994000000000002,
+          "avg_cash_debit": 0.7342257142857141,
+          "avg_effective_payout": 0.22857142857142856,
+          "avg_net": 0.008631428571428578,
+          "sum_net": 0.30210000000000026,
+          "avg_net_plus_one_cent_per_leg": -0.006511428571428577,
+          "net_stress_wo_best_day": -0.03207352941176471,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.1063,
+          "90pct_day_block_ci_after_stress": [
+            -0.10750180555555555,
+            0.10137776515151507
+          ]
+        },
+        "direct_matched": {
+          "n": 35,
+          "days": 27,
+          "avg_effective_debit": 0.2277914285714286,
+          "avg_cash_debit": 0.2277914285714286,
+          "avg_effective_payout": 0.22857142857142856,
+          "avg_net": 0.0007799999999999998,
+          "sum_net": 0.02729999999999999,
+          "avg_net_plus_one_cent_per_leg": -0.00922000000000001,
+          "net_stress_wo_best_day": -0.03486176470588237,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.1063,
+          "90pct_day_block_ci_after_stress": [
+            -0.1095667948717949,
+            0.0976953386809268
+          ]
+        },
+        "parity_yes_and_tails": {
+          "n": 35,
+          "days": 27,
+          "avg_effective_debit": 1.0717485714285715,
+          "avg_cash_debit": 1.0717485714285715,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.07174857142857144,
+          "sum_net": -2.5112000000000005,
+          "avg_net_plus_one_cent_per_leg": -0.10174857142857142,
+          "net_stress_wo_best_day": -0.10352941176470587,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0112,
+          "90pct_day_block_ci_after_stress": [
+            -0.10895046875,
+            -0.09486035714285718
+          ]
+        },
+        "parity_no_and_inside": {
+          "n": 35,
+          "days": 27,
+          "avg_effective_debit": 1.0590142857142857,
+          "avg_cash_debit": 2.059014285714286,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.05901428571428569,
+          "sum_net": -2.0654999999999992,
+          "avg_net_plus_one_cent_per_leg": -0.08901428571428567,
+          "net_stress_wo_best_day": -0.09025588235294114,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0168,
+          "90pct_day_block_ci_after_stress": [
+            -0.09383257551669313,
+            -0.08370620777027024
+          ]
+        }
+      }
+    },
+    "holdout": {
+      "eligible": 7,
+      "status": {
+        "covered": 7
+      },
+      "pair_status": {
+        "matched": 7
+      },
+      "median_bin_width_usd": 99.99999999999797,
+      "cheaper_on_exact_pairs": {
+        "direct": 5,
+        "two_leg": 2
+      },
+      "routes": {
+        "direct": {
+          "n": 7,
+          "days": 6,
+          "avg_effective_debit": 0.22438571428571427,
+          "avg_cash_debit": 0.22438571428571427,
+          "avg_effective_payout": 0.0,
+          "avg_net": -0.22438571428571427,
+          "sum_net": -1.5707,
+          "avg_net_plus_one_cent_per_leg": -0.23438571428571428,
+          "net_stress_wo_best_day": -0.24353333333333335,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 0.159,
+          "90pct_day_block_ci_after_stress": [
+            -0.2599125,
+            -0.20548333333333335
+          ]
+        },
+        "threshold_pair": {
+          "n": 7,
+          "days": 6,
+          "avg_effective_debit": 0.22787142857142853,
+          "avg_cash_debit": 1.2278714285714287,
+          "avg_effective_payout": 0.0,
+          "avg_net": -0.22787142857142853,
+          "sum_net": -1.5950999999999997,
+          "avg_net_plus_one_cent_per_leg": -0.24787142857142852,
+          "net_stress_wo_best_day": -0.25711666666666666,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 0.1723999999999999,
+          "90pct_day_block_ci_after_stress": [
+            -0.27340000000000003,
+            -0.21619999999999992
+          ]
+        },
+        "cheaper_matched": {
+          "n": 7,
+          "days": 6,
+          "avg_effective_debit": 0.21945714285714285,
+          "avg_cash_debit": 0.5051714285714286,
+          "avg_effective_payout": 0.0,
+          "avg_net": -0.21945714285714285,
+          "sum_net": -1.5362,
+          "avg_net_plus_one_cent_per_leg": -0.23231428571428572,
+          "net_stress_wo_best_day": -0.24111666666666667,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 0.159,
+          "90pct_day_block_ci_after_stress": [
+            -0.25912857142857143,
+            -0.2033666666666667
+          ]
+        },
+        "direct_matched": {
+          "n": 7,
+          "days": 6,
+          "avg_effective_debit": 0.22438571428571427,
+          "avg_cash_debit": 0.22438571428571427,
+          "avg_effective_payout": 0.0,
+          "avg_net": -0.22438571428571427,
+          "sum_net": -1.5707,
+          "avg_net_plus_one_cent_per_leg": -0.23438571428571428,
+          "net_stress_wo_best_day": -0.24353333333333335,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 0.159,
+          "90pct_day_block_ci_after_stress": [
+            -0.2599125,
+            -0.20548333333333335
+          ]
+        },
+        "parity_yes_and_tails": {
+          "n": 7,
+          "days": 6,
+          "avg_effective_debit": 1.0781857142857143,
+          "avg_cash_debit": 1.0781857142857143,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.07818571428571428,
+          "sum_net": -0.5472999999999999,
+          "avg_net_plus_one_cent_per_leg": -0.10818571428571429,
+          "net_stress_wo_best_day": -0.11108333333333333,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0606,
+          "90pct_day_block_ci_after_stress": [
+            -0.1180166666666667,
+            -0.10037499999999996
+          ]
+        },
+        "parity_no_and_inside": {
+          "n": 7,
+          "days": 6,
+          "avg_effective_debit": 1.0498428571428573,
+          "avg_cash_debit": 2.049842857142857,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.04984285714285708,
+          "sum_net": -0.34889999999999954,
+          "avg_net_plus_one_cent_per_leg": -0.07984285714285709,
+          "net_stress_wo_best_day": -0.08146666666666663,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0400999999999998,
+          "90pct_day_block_ci_after_stress": [
+            -0.0837749999999999,
+            -0.07466666666666671
+          ]
+        }
+      }
+    },
+    "total": {
+      "eligible": 43,
+      "status": {
+        "covered": 42,
+        "no_unique_containing_bin": 1
+      },
+      "pair_status": {
+        "matched": 42
+      },
+      "median_bin_width_usd": 100.00000000000524,
+      "cheaper_on_exact_pairs": {
+        "two_leg": 20,
+        "direct": 22
+      },
+      "routes": {
+        "direct": {
+          "n": 42,
+          "days": 33,
+          "avg_effective_debit": 0.22722380952380952,
+          "avg_cash_debit": 0.22722380952380952,
+          "avg_effective_payout": 0.19047619047619047,
+          "avg_net": -0.03674761904761905,
+          "sum_net": -1.5434,
+          "avg_net_plus_one_cent_per_leg": -0.04674761904761906,
+          "net_stress_wo_best_day": -0.06892682926829269,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.1063,
+          "90pct_day_block_ci_after_stress": [
+            -0.13289814285714285,
+            0.04639232558139529
+          ]
+        },
+        "threshold_pair": {
+          "n": 42,
+          "days": 33,
+          "avg_effective_debit": 0.2281880952380952,
+          "avg_cash_debit": 1.2281880952380952,
+          "avg_effective_payout": 0.19047619047619047,
+          "avg_net": -0.037711904761904745,
+          "sum_net": -1.5838999999999994,
+          "avg_net_plus_one_cent_per_leg": -0.057711904761904756,
+          "net_stress_wo_best_day": -0.07903414634146341,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.13539999999999996,
+          "90pct_day_block_ci_after_stress": [
+            -0.14468157142857146,
+            0.03587403418803413
+          ]
+        },
+        "cheaper_matched": {
+          "n": 42,
+          "days": 33,
+          "avg_effective_debit": 0.2198595238095238,
+          "avg_cash_debit": 0.6960500000000001,
+          "avg_effective_payout": 0.19047619047619047,
+          "avg_net": -0.029383333333333327,
+          "sum_net": -1.2340999999999998,
+          "avg_net_plus_one_cent_per_leg": -0.044145238095238105,
+          "net_stress_wo_best_day": -0.0662609756097561,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.1063,
+          "90pct_day_block_ci_after_stress": [
+            -0.13075268292682923,
+            0.04951045454545454
+          ]
+        },
+        "direct_matched": {
+          "n": 42,
+          "days": 33,
+          "avg_effective_debit": 0.22722380952380952,
+          "avg_cash_debit": 0.22722380952380952,
+          "avg_effective_payout": 0.19047619047619047,
+          "avg_net": -0.03674761904761905,
+          "sum_net": -1.5434,
+          "avg_net_plus_one_cent_per_leg": -0.04674761904761906,
+          "net_stress_wo_best_day": -0.06892682926829269,
+          "profitable_quotes": 8,
+          "profitable_stressed_quotes": 8,
+          "minimum_effective_debit": 0.1063,
+          "90pct_day_block_ci_after_stress": [
+            -0.13289814285714285,
+            0.04639232558139529
+          ]
+        },
+        "parity_yes_and_tails": {
+          "n": 42,
+          "days": 33,
+          "avg_effective_debit": 1.0728214285714286,
+          "avg_cash_debit": 1.0728214285714286,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.07282142857142858,
+          "sum_net": -3.0585000000000004,
+          "avg_net_plus_one_cent_per_leg": -0.10282142857142858,
+          "net_stress_wo_best_day": -0.10432439024390244,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0112,
+          "90pct_day_block_ci_after_stress": [
+            -0.1091,
+            -0.09675263157894738
+          ]
+        },
+        "parity_no_and_inside": {
+          "n": 42,
+          "days": 33,
+          "avg_effective_debit": 1.057485714285714,
+          "avg_cash_debit": 2.0574857142857144,
+          "avg_effective_payout": 1.0,
+          "avg_net": -0.05748571428571426,
+          "sum_net": -2.4143999999999988,
+          "avg_net_plus_one_cent_per_leg": -0.08748571428571425,
+          "net_stress_wo_best_day": -0.08847804878048778,
+          "profitable_quotes": 0,
+          "profitable_stressed_quotes": 0,
+          "minimum_effective_debit": 1.0168,
+          "90pct_day_block_ci_after_stress": [
+            -0.09173029987760097,
+            -0.08290647727272722
+          ]
+        }
+      }
+    }
+  }
+}

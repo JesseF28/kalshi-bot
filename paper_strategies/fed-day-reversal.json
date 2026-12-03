@@ -1,0 +1,23 @@
+{
+  "name": "Fed-day reversal",
+  "signal": "fed_reversal",
+  "entry_minute": 1,
+  "max_ask_dollars": "0.9999",
+  "slippage_cents": "0",
+  "max_contracts": 250,
+  "wide_quote_contracts": 125,
+  "size_down_spread_cents": "2",
+  "max_entry_dollars": "250.00",
+  "max_open_exposure_dollars": "500.00",
+  "release_times": [
+    "2026-12-09T14:00:00-05:00",
+    "2027-01-27T14:00:00-05:00",
+    "2027-03-17T14:00:00-04:00",
+    "2027-04-28T14:00:00-04:00",
+    "2027-06-09T14:00:00-04:00",
+    "2027-07-28T14:00:00-04:00",
+    "2027-09-15T14:00:00-04:00",
+    "2027-10-27T14:00:00-04:00",
+    "2027-11-17T14:00:00-05:00"
+  ]
+}

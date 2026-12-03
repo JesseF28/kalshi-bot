@@ -1,0 +1,19 @@
+[Unit]
+Description=Kalshi paper trading worker
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=kalshi-paper
+Group=kalshi-paper
+WorkingDirectory=/opt/kalshi-paper/kalshi-bot
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/kalshi-paper/venv/bin/python paper_book.py --strategy paper_strategies/failed-breakout.json --strategy paper_strategies/fed-day-reversal.json
+Restart=on-failure
+RestartSec=10s
+UMask=0077
+NoNewPrivileges=yes
+KillSignal=SIGINT
+
+[Install]
+WantedBy=multi-user.target

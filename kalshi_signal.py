@@ -1,10 +1,11 @@
 """Show Moss's Bitcoin signal alongside the active Kalshi contract."""
 
 import json
+import re
 import sys
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal, InvalidOperation
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -22,6 +23,7 @@ INTERVAL_MINUTES = 15
 INTERVAL_SECONDS = INTERVAL_MINUTES * 60
 SIGNALS = {-1: "DOWN", 0: "NEUTRAL", 1: "UP"}
 OHLCV = ["open", "high", "low", "close", "volume"]
+BTC_TICKER = re.compile(r"KXBTC15M-[0-9]{2}[A-Z]{3}[0-9]{6}-[0-9]{2}")
 
 
 def get_json(url, **query):
@@ -73,7 +75,7 @@ def closed_candles(payload, window_open, minimum):
     return candles
 
 
-def top_of_book(book):
+def top_of_book(book, *, include_liquidity=False):
     bids = {}
     for side in ("yes", "no"):
         levels = book[f"{side}_dollars"]
@@ -85,11 +87,14 @@ def top_of_book(book):
         quotes[f"{side}_bid_dollars"] = str(bid) if bid is not None else None
         # A bid on the opposite side supplies the ask at the complementary price.
         quotes[f"{side}_ask_dollars"] = str(1 - other_bid) if other_bid is not None else None
+        if include_liquidity:
+            levels = book[f"{opposite}_dollars"]
+            quotes[f"{side}_ask_contracts"] = levels[-1][1] if levels else None
     return quotes
 
 
-def snapshot():
-    market, opens, closes = active_market()
+def snapshot(*, include_activity=False, include_liquidity=False, market_info=None):
+    market, opens, closes = market_info if market_info is not None else active_market()
     params = DecisionParams()
     payload = get_json(KRAKEN_OHLC, pair="XBTUSD", interval=INTERVAL_MINUTES)
     candles = closed_candles(payload, opens, minimum=max(params.slow_ma_period, 50) + 1)
@@ -102,7 +107,7 @@ def snapshot():
     if observed_at >= closes:
         raise ValueError("The Kalshi window closed while fetching the snapshot. Run again for the new window")
 
-    return {
+    result = {
         "market_ticker": ticker,
         "window_open_utc": opens.isoformat(),
         "window_close_utc": closes.isoformat(),
@@ -111,8 +116,29 @@ def snapshot():
         "moss_bias": SIGNALS[signal],
         "moss_regime": regime.iloc[-1],
         "kraken_btc_usd_candle_close": float(candles["close"].iloc[-1]),
-        **top_of_book(orderbook["orderbook_fp"]),
+        **top_of_book(orderbook["orderbook_fp"], include_liquidity=include_liquidity),
     }
+    if include_activity:
+        last_four = candles.iloc[-4:]
+        candle_moves = (last_four["close"] / last_four["open"] - 1) * 10_000
+        result["kraken_prior_hour_abs_bp"] = float(candle_moves.abs().mean())
+        result["kraken_prior_bar_bp"] = float(candle_moves.iloc[-1])
+    return result
+
+
+def settlement(ticker):
+    if not BTC_TICKER.fullmatch(ticker):
+        raise ValueError("Enter a Kalshi 15-minute Bitcoin contract ticker.")
+    try:
+        data = get_json(f"{KALSHI_API}/markets/{ticker}")
+    except HTTPError as error:
+        if error.code != 404:
+            raise
+        data = get_json(f"{KALSHI_API}/historical/markets/{ticker}")
+    market = data["market"]
+    outcome = market.get("result")
+    return {"ticker": ticker, "status": market.get("status"),
+            "result": outcome if outcome in ("yes", "no") else None}
 
 
 def main():

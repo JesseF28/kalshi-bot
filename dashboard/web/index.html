@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Your local Bitcoin research, Kalshi replays, and paper trading dashboard.">
+  <title>Bitcoin Research Desk</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail" aria-label="Research navigation">
+      <a class="brand" href="#overview"><span class="asset-mark">₿</span><span>Bitcoin<span class="brand-sub">Research Desk</span></span></a>
+      <nav id="navigation" aria-label="Dashboard views"></nav>
+      <div class="rail-footer"><span class="status-dot"></span><div>Local workspace<span>Paper trading</span></div></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><div class="crumb" id="breadcrumb">Research <span>/</span> Overview</div><div class="top-right"><span class="clock-label">America/Chicago</span><a class="button button-small" href="#live">Live monitor</a></div></header>
+      <main id="main" tabindex="-1"><p role="status" class="empty">Loading the research archive…</p></main>
+    </div>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-body"><button class="icon-button dialog-close" type="button" data-action="close-detail" aria-label="Close details">×</button><div id="detail-content"></div></div></dialog>
+</body>
+</html>

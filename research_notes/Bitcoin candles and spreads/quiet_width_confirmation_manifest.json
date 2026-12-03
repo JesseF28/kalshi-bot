@@ -1,0 +1,6 @@
+{
+  "windows": 204,
+  "earliest_utc": "2026-11-01T00:00:00+00:00",
+  "end_utc_exclusive": "2026-12-02T00:00:00+00:00",
+  "excluded_hours": 298
+}

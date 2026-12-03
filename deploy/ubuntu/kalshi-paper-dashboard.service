@@ -1,0 +1,18 @@
+[Unit]
+Description=Kalshi paper dashboard
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=kalshi-paper
+Group=kalshi-paper
+WorkingDirectory=/opt/kalshi-paper/kalshi-bot
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/kalshi-paper/venv/bin/python dashboard_server.py --port 8877
+Restart=on-failure
+RestartSec=10s
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

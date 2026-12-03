@@ -1,0 +1,78 @@
+[
+  {
+    "event": "Russia announces invasion of Ukraine",
+    "category": "escalation",
+    "timestamp_utc": "2022-02-24T03:00:00Z",
+    "anchor": "Approximately 03:00 GMT public televised announcement. Compare adjacent earlier candle due to rounded dispatch time.",
+    "sources": ["https://www.aljazeera.com/news/2022/2/24/timeline-putin-attacks-ukraine-how-it-happened"],
+    "alternate_utc": "2022-02-24T02:59:00Z"
+  },
+  {
+    "event": "October 7 attacks begin in Israel",
+    "category": "escalation",
+    "timestamp_utc": "2023-10-07T03:29:00Z",
+    "anchor": "Public rocket sirens at 06:29 Israel daylight time. This marker precedes wider reporting of the full attack.",
+    "sources": ["https://ynet-pic1.yit.co.il/picserver6/wcm_upload_files/2025/03/19/B1kdBS00hJg/The_7_October_Parliamentary_Commission_Report___The_Roberts_Report_.pdf#page=20", "https://www.timesofisrael.com/liveblog-october-7-2023/"],
+    "alternate_utc": "2023-10-07T03:31:00Z"
+  },
+  {
+    "event": "Iran launches drones toward Israel",
+    "category": "escalation",
+    "timestamp_utc": "2024-04-13T19:48:00Z",
+    "anchor": "Times of Israel public report at 22:48 Israel daylight time citing Axios. Alternate 23:12 liveblog report of IDF confirmation.",
+    "sources": ["https://www.timesofisrael.com/liveblog-april-13-2024/"],
+    "alternate_utc": "2024-04-13T20:12:00Z"
+  },
+  {
+    "event": "Iran launches ballistic missiles toward Israel",
+    "category": "escalation",
+    "timestamp_utc": "2024-10-01T16:34:00Z",
+    "anchor": "16:34 UTC liveblog report of IDF confirming attack. Alternate 13:45 UTC earlier US warning of an imminent launch.",
+    "sources": ["https://www.timesofisrael.com/liveblog-october-1-2024/"],
+    "alternate_utc": "2024-10-01T13:45:00Z"
+  },
+  {
+    "event": "Israel announces strikes on Iran",
+    "category": "escalation",
+    "timestamp_utc": "2025-06-13T00:11:00Z",
+    "anchor": "03:11 Israel daylight time liveblog report of Israel's defense minister's announcement. The nationwide emergency directive effective 03:00 local is in the same quarter-hour.",
+    "sources": ["https://www.timesofisrael.com/liveblog-june-13-2025/", "https://www.gov.il/en/pages/update-for-tourists"],
+    "alternate_utc": "2025-06-13T00:00:00Z"
+  },
+  {
+    "event": "U.S. announces strikes on Iranian nuclear sites",
+    "category": "escalation",
+    "timestamp_utc": "2025-06-21T23:50:00Z",
+    "anchor": "Trump Truth Social post at 19:50 EDT, as recorded by a House filing. Time is announcement, not physical onset.",
+    "sources": ["https://docs.house.gov/billsthisweek/20250623/Al%20Green%20Impeachment%206.24.pdf#page=3", "https://truthsocial.com/@realDonaldTrump/posts/114724035571020048"]
+  },
+  {
+    "event": "U.S. and Israel begin strikes on Iran",
+    "category": "escalation",
+    "timestamp_utc": "2026-02-28T06:15:00Z",
+    "anchor": "CENTCOM reports physical onset at 01:15 EST. CNN reporting places public emergency sirens and Israeli announcement around 08:15 Israel standard time. Alternate approximately 02:30 EST U.S. presidential confirmation.",
+    "sources": ["https://www.centcom.mil/OPERATIONS-AND-EXERCISES/EPIC-FURY/", "https://transcripts.cnn.com/show/ctmo/date/2026-02-28/segment/01", "https://www.youtube.com/watch?v=f8-bBDBps-Y"],
+    "alternate_utc": "2026-02-28T07:30:00Z"
+  },
+  {
+    "event": "U.S. announces 90-day pause on most reciprocal tariffs",
+    "category": "relief",
+    "timestamp_utc": "2025-04-09T17:18:00Z",
+    "anchor": "13:18 EDT presidential social media post, timing confirmed by U.S. Trade Representative's Senate response. Excludes tariffs on China, which the same announcement raised.",
+    "sources": ["https://www.finance.senate.gov/imo/media/doc/responses_to_questions_for_the_record_to_jamieson_greer2.pdf#page=19", "https://www.govinfo.gov/content/pkg/DCPD-202500452/html/DCPD-202500452.htm"]
+  },
+  {
+    "event": "U.S. announces Israel–Iran ceasefire",
+    "category": "relief",
+    "timestamp_utc": "2025-06-23T22:02:00Z",
+    "anchor": "Complete and total ceasefire social media post at 18:02 EDT as reported by Al-Monitor. Earlier peace messaging and reports may already have moved the market.",
+    "sources": ["https://www.al-monitor.com/originals/2025/06/trump-announces-iran-israel-ceasefire-irgc-targets-qatars-al-udeid", "https://www.washingtonpost.com/politics/interactive/2025/trump-iran-strikes-timeline/"]
+  },
+  {
+    "event": "U.S. announces two-week Iran ceasefire",
+    "category": "relief",
+    "timestamp_utc": "2026-04-07T22:32:00Z",
+    "anchor": "Presidential Truth Social statement around 18:32 EDT, archived by the American Presidency Project. Previously stated deadline was 20:00 EDT so negotiations were publicly anticipated.",
+    "sources": ["https://www.presidency.ucsb.edu/documents/statement-united-states-military-operations-iran-0", "https://www.youtube.com/watch?v=uOl_T-tLMPs", "https://www.wxxinews.org/npr-news/2026-04-07/in-a-stark-reversal-president-trump-announces-two-week-ceasefire-with-iran"]
+  }
+]

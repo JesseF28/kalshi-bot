@@ -1,0 +1,22 @@
+[Unit]
+Description=Overnight frozen-rule live quote research
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=kalshi-paper
+Group=kalshi-paper
+WorkingDirectory=/opt/kalshi-paper
+Environment=PYTHONUNBUFFERED=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+ExecStart=/opt/kalshi-paper/venv/bin/python "/opt/kalshi-paper/research_notes/Overnight strategy search/overnight_shadow.py" --workspace /opt/kalshi-paper --output "/opt/kalshi-paper/research_notes/Overnight strategy search/2026-12-03" --report "/opt/kalshi-paper/research_notes/Overnight strategy search/Overnight live-quote shadow tests.md" --until 2026-12-03T07:00:00-06:00
+Nice=15
+CPUQuota=10%
+MemoryHigh=115M
+MemoryMax=155M
+Restart=on-failure
+RestartSec=30s
+NoNewPrivileges=yes
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

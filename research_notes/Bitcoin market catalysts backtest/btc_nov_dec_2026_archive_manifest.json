@@ -1,0 +1,188 @@
+[
+  {
+    "date": "2026-11-01",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-01.zip",
+    "sha256": "7fd85d370cfe9c0547d055c37ec340e7c45d720f8733bf3b7ae9d0323a10786a",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-02",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-02.zip",
+    "sha256": "68e219cdb461e6c2913a528f7bd4cc69287cc2b8d7500243d2e56e7e95a3b475",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-03",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-03.zip",
+    "sha256": "d2cb3dacc23b945e3807cc522700f520805dfeb9779f98d5e53eb7531c737580",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-04",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-04.zip",
+    "sha256": "d468dd0cd250feb3cd2d8d62b5226135df133c86aac4eb9792af69d232bb0c5d",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-05",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-05.zip",
+    "sha256": "9d01856d0f417521685ac2ab28e0e45c82c9a98118f52ea418297e74e4d0dbff",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-06",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-06.zip",
+    "sha256": "c0370968ba2386e1f8d6201918caa43909f44ee8bdfd6ae0833758acb969d134",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-07",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-07.zip",
+    "sha256": "f2d617dba44399192ea35904b63afb6e4f6586e2ab8f032f53eaaf567a6a36f2",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-08",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-08.zip",
+    "sha256": "70a4a6e3bbe52a4db8935953c8395fdb46903fd656588d84a8cb191dbf46a024",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-09",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-09.zip",
+    "sha256": "948ed11e051a31c1d6b5db3ae437133a702063410c3ca5fa12b6af04120ac44c",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-10",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-10.zip",
+    "sha256": "37bb9856076526e351fd42f17e673ade8dcea237811df7e53fda5fe23787a8df",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-11",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-11.zip",
+    "sha256": "b6624010c3f27d4388531e122e0f4ca367a3ebf7acf240f732c953009b6f2da8",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-12",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-12.zip",
+    "sha256": "465b84e000b4c8c4a7994371a147514095f5d9028b52696e8b402258978c30f9",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-13",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-13.zip",
+    "sha256": "75509367e6e693dcb889c4ae5977c9d277b4e14c565d90e742e779b9d3f901bd",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-14",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-14.zip",
+    "sha256": "72133703dacbddcdd9fb88be4a3c0dd0364b8bde5c3a9fb89c0b08b06526149e",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-15",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-15.zip",
+    "sha256": "58ffb6f2b549bcf87d56d0df5556c523dc01f88c0b2ae929c74bfb36d45ff0d8",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-16",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-16.zip",
+    "sha256": "ba37927eb2a1ca3c6bcaf95a62654d6a68ca12212b8253bfa27bfe9b8e4cc6d1",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-17",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-17.zip",
+    "sha256": "26098cf04591d1e02bc5259500f1d47111a6c20adbed0abcfe1b03b32cf43918",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-18",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-18.zip",
+    "sha256": "226faf7d9c52069ade6ad562386e1f23f6c6cfc1c296e69680ccbef94ac187b7",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-19",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-19.zip",
+    "sha256": "0f6573f944536fba33bb05761e1fa6030c16a69159411dec3e9947185fbfd736",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-20",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-20.zip",
+    "sha256": "b085c06d206183556cb4f9e60d1cbf56adf4de30969b8d6e09220fa7929a382c",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-21",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-21.zip",
+    "sha256": "fbf8562e295f1a1bf1faa752071686c43411d9f84cc9dd7fbb3385c3dbf18953",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-22",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-22.zip",
+    "sha256": "6cfe087b38623d2eaced763f6018fc83dc71216eed4abee1d17f86210b3b18f3",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-23",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-23.zip",
+    "sha256": "7fd95d1502ad2b9659cb759941f919f1db9551df1cb409aac3017e04b82c7b11",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-24",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-24.zip",
+    "sha256": "ee2b02cdd5dcd1c6d7f81b23a978675bdcafcfca756295b60c82ac77b2e36241",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-25",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-25.zip",
+    "sha256": "5e85f0d9c014c610ad3120e27cfd33ea1ecce09d455b6f3e135cf94026a3ae2d",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-26",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-26.zip",
+    "sha256": "76b1aa62d2b280ff1259b5b9efa94f4948a2b387d2ac375c6e69b2818202cc7e",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-27",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-27.zip",
+    "sha256": "6b14d031e4323a4863161f07071586e2b47a5aa18ae0ca3e6b9dc89c5a2ca982",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-28",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-28.zip",
+    "sha256": "e7a2bcb23693c17121cabe7f9d873587dcfbddaf083cfaa646b384d5218c2aca",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-29",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-29.zip",
+    "sha256": "3810fb23cf631514b98af897b42e7d2e601c3c4de55262bdc99d4525e114a144",
+    "bars": 96
+  },
+  {
+    "date": "2026-11-30",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-11-30.zip",
+    "sha256": "8b02ed0508815b8e9cf1466fef108d4c6ef3da6da180f5937ebbc79fa7d599e5",
+    "bars": 96
+  },
+  {
+    "date": "2026-12-01",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-12-01.zip",
+    "sha256": "0782090eb54caefff7eef5cc009fda0411019225048c22f44140258aec9905c9",
+    "bars": 96
+  }
+]

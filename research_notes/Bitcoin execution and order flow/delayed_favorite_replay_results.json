@@ -1,0 +1,145 @@
+{
+  "rule": "At minute +5 choose the midpoint favorite when its ask\nis 70 to under 90 cents. The immediate comparator buys that side at +5. The\ndelayed rule buys the same side at the first of +9 and +12 when it remains the\nmidpoint favorite and the ask is at least 2 cents below the original ask.\nAn unavailable or failing later quote is skipped, with zero P&L if neither\nobservation qualifies. Use one contract per market and hold to settlement.\n\nNo parameter selection. Compare before and from 2026-11-16 UTC. For follow-up,\nrequire positive fee-plus-one-cent P&L and superiority to immediate entry in\nboth periods, at least 20 entries across five days in each, and positive later\nP&L after the best day is removed. This is a quoted execution approximation.",
+  "input_sha256": "ea93794533aa3e1754dc67ba6e5d6fbfb02ce01412aba1d0d6d832667c301b72",
+  "markets": 5600,
+  "first_market_open_utc": "2026-10-04T00:00:00+00:00",
+  "last_market_close_utc": "2026-12-02T00:00:00+00:00",
+  "later_start_utc": "2026-11-16",
+  "coverage": {
+    "earlier": {
+      "markets": 4080,
+      "valid": {
+        "5": 4080,
+        "9": 4080,
+        "12": 4047
+      }
+    },
+    "later": {
+      "markets": 1520,
+      "valid": {
+        "5": 1520,
+        "9": 1520,
+        "12": 1499
+      }
+    }
+  },
+  "follow_up_hurdle_met": false,
+  "earlier": {
+    "initial_eligible": 1791,
+    "immediate": {
+      "entries": 1791,
+      "utc_days": 43,
+      "wins": 1388,
+      "average_ask_cents": 78.7945,
+      "average_fee_plus_stress_cost_cents": 80.906,
+      "net_per_entry_cents": -2.4482,
+      "stressed_net_per_entry_cents": -3.4074,
+      "net_per_opportunity_cents": -2.4482,
+      "stressed_net_per_opportunity_cents": -3.4074,
+      "stressed_pnl_dollars": -61.027,
+      "stressed_pnl_excluding_best_day_dollars": -66.2994
+    },
+    "delayed": {
+      "entries": 443,
+      "utc_days": 43,
+      "wins": 261,
+      "average_ask_cents": 66.7607,
+      "average_fee_plus_stress_cost_cents": 69.236,
+      "net_per_entry_cents": -9.3436,
+      "stressed_net_per_entry_cents": -10.3195,
+      "net_per_opportunity_cents": -2.3111,
+      "stressed_net_per_opportunity_cents": -2.5525,
+      "stressed_pnl_dollars": -45.7153,
+      "stressed_pnl_excluding_best_day_dollars": -49.1408
+    },
+    "delayed_entries_by_minute": {
+      "9": 339,
+      "12": 104
+    },
+    "skipped": 1348,
+    "average_ask_reduction_on_delayed_entries_cents": 12.219,
+    "immediate_on_delayed_entries_ex_post": {
+      "entries": 443,
+      "utc_days": 43,
+      "wins": 261,
+      "average_ask_cents": 78.9797,
+      "average_fee_plus_stress_cost_cents": 81.0844,
+      "net_per_entry_cents": -21.2085,
+      "stressed_net_per_entry_cents": -22.1679,
+      "net_per_opportunity_cents": -21.2085,
+      "stressed_net_per_opportunity_cents": -22.1679,
+      "stressed_pnl_dollars": -98.2038,
+      "stressed_pnl_excluding_best_day_dollars": -100.646
+    },
+    "stressed_delayed_minus_immediate_per_opportunity_cents": 0.8549,
+    "day_bootstrap_percentile_95_ci_per_opportunity_cents": {
+      "delayed_stressed_net": [
+        -3.8331,
+        -1.2981
+      ],
+      "delayed_minus_immediate_stressed_net": [
+        -0.5025,
+        2.2272
+      ]
+    }
+  },
+  "later": {
+    "initial_eligible": 617,
+    "immediate": {
+      "entries": 617,
+      "utc_days": 16,
+      "wins": 459,
+      "average_ask_cents": 79.0486,
+      "average_fee_plus_stress_cost_cents": 81.15,
+      "net_per_entry_cents": -5.7986,
+      "stressed_net_per_entry_cents": -6.7578,
+      "net_per_opportunity_cents": -5.7986,
+      "stressed_net_per_opportunity_cents": -6.7578,
+      "stressed_pnl_dollars": -41.6955,
+      "stressed_pnl_excluding_best_day_dollars": -42.7372
+    },
+    "delayed": {
+      "entries": 186,
+      "utc_days": 16,
+      "wins": 118,
+      "average_ask_cents": 66.672,
+      "average_fee_plus_stress_cost_cents": 69.1466,
+      "net_per_entry_cents": -4.7301,
+      "stressed_net_per_entry_cents": -5.7058,
+      "net_per_opportunity_cents": -1.4259,
+      "stressed_net_per_opportunity_cents": -1.72,
+      "stressed_pnl_dollars": -10.6127,
+      "stressed_pnl_excluding_best_day_dollars": -11.8546
+    },
+    "delayed_entries_by_minute": {
+      "9": 146,
+      "12": 40
+    },
+    "skipped": 431,
+    "average_ask_reduction_on_delayed_entries_cents": 13.0968,
+    "immediate_on_delayed_entries_ex_post": {
+      "entries": 186,
+      "utc_days": 16,
+      "wins": 118,
+      "average_ask_cents": 79.7688,
+      "average_fee_plus_stress_cost_cents": 81.8412,
+      "net_per_entry_cents": -17.442,
+      "stressed_net_per_entry_cents": -18.4003,
+      "net_per_opportunity_cents": -17.442,
+      "stressed_net_per_opportunity_cents": -18.4003,
+      "stressed_pnl_dollars": -34.2246,
+      "stressed_pnl_excluding_best_day_dollars": -34.0167
+    },
+    "stressed_delayed_minus_immediate_per_opportunity_cents": 5.0377,
+    "day_bootstrap_percentile_95_ci_per_opportunity_cents": {
+      "delayed_stressed_net": [
+        -3.3442,
+        -0.1198
+      ],
+      "delayed_minus_immediate_stressed_net": [
+        3.3146,
+        6.8644
+      ]
+    }
+  }
+}

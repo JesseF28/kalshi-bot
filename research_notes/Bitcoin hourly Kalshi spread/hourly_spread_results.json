@@ -1,0 +1,153 @@
+{
+  "start_utc": "2025-12-02T00:00:00+00:00",
+  "end_utc_exclusive": "2026-12-02T00:00:00+00:00",
+  "later_start_utc": "2026-08-01T00:00:00+00:00",
+  "entry_seconds": 60,
+  "band": 0.005,
+  "maximum_strike_distance": 0.008,
+  "threshold_bp": 40.097468,
+  "total_hours": 8760,
+  "active": {
+    "eligible": 396,
+    "scored": 335,
+    "coverage": {
+      "scored": 335,
+      "no_two_sided_quote": 4,
+      "no_strike_pair": 52,
+      "no_event": 4,
+      "cost_ge_payout": 1
+    },
+    "wins": 138,
+    "hit_rate": 0.41194029850746267,
+    "mean_cost": 0.47193940298507464,
+    "net_per_pair": -0.059999104477611934,
+    "total_net": -20.0997,
+    "week_ci_95": [
+      -0.12403284351236082,
+      0.0024992049819808956
+    ],
+    "net_after_one_cent_extra_per_leg": -0.07999910447761194,
+    "net_after_two_cents_extra_per_leg": -0.09999910447761193,
+    "net_without_best_day": -0.0665176291793313,
+    "excluded_day_ct": "2026-11-14",
+    "mean_low_distance": 0.006019051381353352,
+    "mean_high_distance": 0.006020860150339007
+  },
+  "earlier_active": {
+    "eligible": 304,
+    "scored": 243,
+    "coverage": {
+      "scored": 243,
+      "no_two_sided_quote": 4,
+      "no_strike_pair": 52,
+      "no_event": 4,
+      "cost_ge_payout": 1
+    },
+    "wins": 98,
+    "hit_rate": 0.40329218106995884,
+    "mean_cost": 0.46824814814814814,
+    "net_per_pair": -0.06495596707818929,
+    "total_net": -15.7843,
+    "week_ci_95": [
+      -0.15160694735143607,
+      0.007814956039935803
+    ],
+    "net_after_one_cent_extra_per_leg": -0.0849559670781893,
+    "net_after_two_cents_extra_per_leg": -0.1049559670781893,
+    "net_without_best_day": -0.07191333333333332,
+    "excluded_day_ct": "2026-03-23",
+    "mean_low_distance": 0.006156032128873693,
+    "mean_high_distance": 0.006131638850477306
+  },
+  "later_active": {
+    "eligible": 92,
+    "scored": 92,
+    "coverage": {
+      "scored": 92
+    },
+    "wins": 40,
+    "hit_rate": 0.43478260869565216,
+    "mean_cost": 0.48168913043478256,
+    "net_per_pair": -0.04690652173913043,
+    "total_net": -4.3154,
+    "week_ci_95": [
+      -0.14271927866541353,
+      0.08205735887096759
+    ],
+    "net_after_one_cent_extra_per_leg": -0.06690652173913043,
+    "net_after_two_cents_extra_per_leg": -0.08690652173913044,
+    "net_without_best_day": -0.07093023255813953,
+    "excluded_day_ct": "2026-11-14",
+    "mean_low_distance": 0.005657243537359411,
+    "mean_high_distance": 0.005728259888017192
+  },
+  "matched_control": {
+    "eligible": 392,
+    "scored": 278,
+    "coverage": {
+      "scored": 278,
+      "no_strike_pair": 37,
+      "no_event": 4,
+      "no_two_sided_quote": 73
+    },
+    "wins": 71,
+    "hit_rate": 0.25539568345323743,
+    "mean_cost": 0.3086834532374101,
+    "net_per_pair": -0.05328776978417266,
+    "total_net": -14.814,
+    "week_ci_95": [
+      -0.10469600882594415,
+      -0.004644069666363122
+    ],
+    "net_after_one_cent_extra_per_leg": -0.07328776978417266,
+    "net_after_two_cents_extra_per_leg": -0.09328776978417266,
+    "net_without_best_day": -0.06055970695970695,
+    "excluded_day_ct": "2026-01-27",
+    "mean_low_distance": 0.0059696637553547285,
+    "mean_high_distance": 0.005954774555858892
+  },
+  "fully_matched_active": {
+    "eligible": 245,
+    "scored": 245,
+    "coverage": {
+      "scored": 245
+    },
+    "wins": 101,
+    "hit_rate": 0.4122448979591837,
+    "mean_cost": 0.4803048979591837,
+    "net_per_pair": -0.06806000000000001,
+    "total_net": -16.6747,
+    "week_ci_95": [
+      -0.13145513884084914,
+      -0.0026653079005832113
+    ],
+    "net_after_one_cent_extra_per_leg": -0.08806000000000001,
+    "net_after_two_cents_extra_per_leg": -0.10806000000000002,
+    "net_without_best_day": -0.07499834710743801,
+    "excluded_day_ct": "2026-03-23",
+    "mean_low_distance": 0.005973027918995111,
+    "mean_high_distance": 0.005950651780915334
+  },
+  "fully_matched_control": {
+    "eligible": 245,
+    "scored": 245,
+    "coverage": {
+      "scored": 245
+    },
+    "wins": 59,
+    "hit_rate": 0.24081632653061225,
+    "mean_cost": 0.29860326530612247,
+    "net_per_pair": -0.05778693877551021,
+    "total_net": -14.1578,
+    "week_ci_95": [
+      -0.11022764366475232,
+      -0.005750671052631597
+    ],
+    "net_after_one_cent_extra_per_leg": -0.07778693877551021,
+    "net_after_two_cents_extra_per_leg": -0.0977869387755102,
+    "net_without_best_day": -0.06396543209876544,
+    "excluded_day_ct": "2026-10-08",
+    "mean_low_distance": 0.005944686301854639,
+    "mean_high_distance": 0.005959913490801672
+  }
+}

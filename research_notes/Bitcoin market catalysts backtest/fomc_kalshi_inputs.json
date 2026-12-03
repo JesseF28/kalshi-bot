@@ -1,0 +1,649 @@
+{
+  "KXBTC15M-26APR291430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-04-29T18:30:00Z",
+      "created_time": "2026-04-29T00:02:29.327283Z",
+      "event_ticker": "KXBTC15M-26APR291430",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-04-29T18:35:00Z",
+      "expiration_value": "75102.99",
+      "floor_strike": 75186.84,
+      "last_price_dollars": "0.0010",
+      "latest_expiration_time": "2026-05-06T18:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.9990",
+      "no_sub_title": "Target price: TBD",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-04-29T18:35:00Z",
+      "open_interest_fp": "0.00",
+      "open_time": "2026-04-29T18:15:00Z",
+      "previous_price_dollars": "0.0010",
+      "previous_yes_ask_dollars": "0.0010",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "tapered_deci_cent",
+      "price_ranges": [
+        {
+          "end": "0.1000",
+          "start": "0.0000",
+          "step": "0.0010"
+        },
+        {
+          "end": "0.9000",
+          "start": "0.1000",
+          "step": "0.0100"
+        },
+        {
+          "end": "1.0000",
+          "start": "0.9000",
+          "step": "0.0010"
+        }
+      ],
+      "result": "no",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EDT on Apr 29, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EDT on April 29, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1,
+      "settlement_ts": "2026-04-29T18:30:13.926335Z",
+      "settlement_value_dollars": "0.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26APR291430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-04-29T18:30:14.000777Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "319081.58",
+      "yes_ask_dollars": "0.0010",
+      "yes_ask_size_fp": "-9488.60",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Target Price: $75,186.84"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1777486560,
+          "open_interest": "17129.60",
+          "price": {
+            "close": "0.4500",
+            "high": "0.6200",
+            "low": "0.3500",
+            "mean": "0.4209",
+            "open": "0.5400",
+            "previous": null
+          },
+          "volume": "20458.64",
+          "yes_ask": {
+            "close": "0.4600",
+            "high": "0.9990",
+            "low": "0.3900",
+            "open": "0.9990"
+          },
+          "yes_bid": {
+            "close": "0.4500",
+            "high": "0.5500",
+            "low": "0.0000",
+            "open": "0.0000"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26APR291430-30"
+    },
+    "route": "/historical/markets/KXBTC15M-26APR291430-30/candlesticks"
+  },
+  "KXBTC15M-26JAN281430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-01-28T19:30:00Z",
+      "created_time": "2026-01-28T01:01:29.335711Z",
+      "event_ticker": "KXBTC15M-26JAN281430",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-01-28T19:35:00Z",
+      "expiration_value": "89426.10",
+      "floor_strike": 89223.62,
+      "last_price_dollars": "0.9900",
+      "latest_expiration_time": "2026-02-04T19:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Price to beat: TBD",
+      "notional_value_dollars": "1.0000",
+      "open_interest_fp": "0.00",
+      "open_time": "2026-01-28T19:15:00Z",
+      "previous_price_dollars": "0.9900",
+      "previous_yes_ask_dollars": "1.0000",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "linear_cent",
+      "price_ranges": [
+        {
+          "end": "1.0000",
+          "start": "0.0000",
+          "step": "0.0100"
+        }
+      ],
+      "result": "yes",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EST on Jan 28, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EST on January 28, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 60,
+      "settlement_ts": "2026-01-28T19:31:59.910157Z",
+      "settlement_value_dollars": "1.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26JAN281430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-02-19T08:48:16.628714Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "27278.00",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Price to beat: $89,223.61"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1769627760,
+          "open_interest": "220.00",
+          "price": {
+            "close": "0.6000",
+            "high": "0.7900",
+            "low": "0.4700",
+            "mean": "0.6690",
+            "open": "0.5900",
+            "previous": null
+          },
+          "volume": "338.00",
+          "yes_ask": {
+            "close": "0.6700",
+            "high": "1.0000",
+            "low": "0.4200",
+            "open": "1.0000"
+          },
+          "yes_bid": {
+            "close": "0.5900",
+            "high": "0.7800",
+            "low": "0.2500",
+            "open": "0.2500"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26JAN281430-30"
+    },
+    "route": "/historical/markets/KXBTC15M-26JAN281430-30/candlesticks"
+  },
+  "KXBTC15M-26JUL291430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-07-29T18:30:00Z",
+      "created_time": "2026-07-29T00:00:58.416999Z",
+      "custom_strike": {
+        "round_digits": "2"
+      },
+      "event_ticker": "KXBTC15M-26JUL291430",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-07-29T18:35:00Z",
+      "expiration_value": "64028.33",
+      "floor_strike": 64289.05,
+      "last_price_dollars": "0.0010",
+      "latest_expiration_time": "2026-08-05T18:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Target price: TBD",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-07-29T18:35:00Z",
+      "open_interest_fp": "0.00",
+      "open_time": "2026-07-29T18:15:00Z",
+      "previous_price_dollars": "0.0010",
+      "previous_yes_ask_dollars": "1.0000",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "tapered_deci_cent",
+      "price_ranges": [
+        {
+          "end": "0.1000",
+          "start": "0.0000",
+          "step": "0.0010"
+        },
+        {
+          "end": "0.9000",
+          "start": "0.1000",
+          "step": "0.0100"
+        },
+        {
+          "end": "1.0000",
+          "start": "0.9000",
+          "step": "0.0010"
+        }
+      ],
+      "result": "no",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EDT on Jul 29, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EDT on July 29, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices, rounded to the nearest 2 decimal places.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1,
+      "settlement_ts": "2026-07-29T18:30:06.032173Z",
+      "settlement_value_dollars": "0.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26JUL291430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-07-29T18:30:06.071027Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "1309036.24",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Target Price: $64,289.05"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1785348960,
+          "open_interest": "103012.25",
+          "price": {
+            "close": "0.4200",
+            "high": "0.5600",
+            "low": "0.4100",
+            "mean": "0.4872",
+            "open": "0.4800",
+            "previous": null
+          },
+          "volume": "154402.45",
+          "yes_ask": {
+            "close": "0.4300",
+            "high": "0.9900",
+            "low": "0.4200",
+            "open": "0.9900"
+          },
+          "yes_bid": {
+            "close": "0.4200",
+            "high": "0.5500",
+            "low": "0.0000",
+            "open": "0.0000"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26JUL291430-30"
+    },
+    "route": "/historical/markets/KXBTC15M-26JUL291430-30/candlesticks"
+  },
+  "KXBTC15M-26JUN171430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-06-17T18:30:00Z",
+      "created_time": "2026-06-17T00:01:17.522149Z",
+      "event_ticker": "KXBTC15M-26JUN171430",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-06-17T18:35:00Z",
+      "expiration_value": "65323.32",
+      "floor_strike": 65270.93,
+      "last_price_dollars": "0.9990",
+      "latest_expiration_time": "2026-06-24T18:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Target price: TBD",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-06-17T18:35:00Z",
+      "open_interest_fp": "0.00",
+      "open_time": "2026-06-17T18:15:00Z",
+      "previous_price_dollars": "0.9990",
+      "previous_yes_ask_dollars": "1.0000",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "tapered_deci_cent",
+      "price_ranges": [
+        {
+          "end": "0.1000",
+          "start": "0.0000",
+          "step": "0.0010"
+        },
+        {
+          "end": "0.9000",
+          "start": "0.1000",
+          "step": "0.0100"
+        },
+        {
+          "end": "1.0000",
+          "start": "0.9000",
+          "step": "0.0010"
+        }
+      ],
+      "result": "yes",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EDT on Jun 17, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EDT on June 17, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices, rounded to the nearest 2 decimal places.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1,
+      "settlement_ts": "2026-06-17T18:30:03.398989Z",
+      "settlement_value_dollars": "1.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26JUN171430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-06-17T18:30:03.737519Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "900049.06",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Target Price: $65,270.93"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1781720160,
+          "open_interest": "29124.91",
+          "price": {
+            "close": "0.6900",
+            "high": "0.7000",
+            "low": "0.4400",
+            "mean": "0.6197",
+            "open": "0.4600",
+            "previous": null
+          },
+          "volume": "46212.67",
+          "yes_ask": {
+            "close": "0.6900",
+            "high": "0.9990",
+            "low": "0.4500",
+            "open": "0.9990"
+          },
+          "yes_bid": {
+            "close": "0.6800",
+            "high": "0.6900",
+            "low": "0.0000",
+            "open": "0.0000"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26JUN171430-30"
+    },
+    "route": "/historical/markets/KXBTC15M-26JUN171430-30/candlesticks"
+  },
+  "KXBTC15M-26MAR181430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-03-18T18:30:00Z",
+      "created_time": "2026-03-18T00:01:45.09432Z",
+      "event_ticker": "KXBTC15M-26MAR181430",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-03-18T18:35:00Z",
+      "expiration_value": "71669.79",
+      "floor_strike": 71872.09,
+      "last_price_dollars": "0.0010",
+      "latest_expiration_time": "2026-03-25T18:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Target price: TBD",
+      "notional_value_dollars": "1.0000",
+      "open_interest_fp": "0.00",
+      "open_time": "2026-03-18T18:15:00Z",
+      "previous_price_dollars": "0.0010",
+      "previous_yes_ask_dollars": "1.0000",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "tapered_deci_cent",
+      "price_ranges": [
+        {
+          "end": "0.1000",
+          "start": "0.0000",
+          "step": "0.0010"
+        },
+        {
+          "end": "0.9000",
+          "start": "0.1000",
+          "step": "0.0100"
+        },
+        {
+          "end": "1.0000",
+          "start": "0.9000",
+          "step": "0.0010"
+        }
+      ],
+      "result": "no",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EDT on Mar 18, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EST on March 18, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1,
+      "settlement_ts": "2026-03-18T18:31:19.20412Z",
+      "settlement_value_dollars": "0.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26MAR181430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-03-18T18:31:19.294826Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "239688.00",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Price to beat: $71,872.08"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1773857760,
+          "open_interest": "9182.00",
+          "price": {
+            "close": "0.2800",
+            "high": "0.8500",
+            "low": "0.2100",
+            "mean": "0.4055",
+            "open": "0.4800",
+            "previous": null
+          },
+          "volume": "12572.00",
+          "yes_ask": {
+            "close": "0.2800",
+            "high": "0.9900",
+            "low": "0.2200",
+            "open": "0.9900"
+          },
+          "yes_bid": {
+            "close": "0.2700",
+            "high": "0.5300",
+            "low": "0.0000",
+            "open": "0.0000"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26MAR181430-30"
+    },
+    "route": "/historical/markets/KXBTC15M-26MAR181430-30/candlesticks"
+  },
+  "KXBTC15M-26OCT281430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-10-28T18:30:00Z",
+      "created_time": "2026-10-27T20:01:07.757298Z",
+      "custom_strike": {
+        "round_digits": "2"
+      },
+      "event_ticker": "KXBTC15M-26OCT281430",
+      "exchange_index": 2,
+      "expected_expiration_time": "2026-10-28T18:35:00Z",
+      "expiration_value": "80833.95",
+      "floor_strike": 80705.89,
+      "last_price_dollars": "0.9990",
+      "latest_expiration_time": "2026-11-04T18:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Target price: TBD",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-10-28T18:35:00Z",
+      "open_interest_fp": "1119959.85",
+      "open_time": "2026-10-28T18:15:00Z",
+      "previous_price_dollars": "0.9990",
+      "previous_yes_ask_dollars": "1.0000",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "tapered_deci_cent",
+      "price_ranges": [
+        {
+          "end": "0.1000",
+          "start": "0.0000",
+          "step": "0.0010"
+        },
+        {
+          "end": "0.9000",
+          "start": "0.1000",
+          "step": "0.0100"
+        },
+        {
+          "end": "1.0000",
+          "start": "0.9000",
+          "step": "0.0010"
+        }
+      ],
+      "result": "yes",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EDT on Oct 28, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EDT on October 28, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices, rounded to the nearest 2 decimal places.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1,
+      "settlement_ts": "2026-10-28T18:30:05.028979Z",
+      "settlement_value_dollars": "1.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26OCT281430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-10-28T18:30:05.328505Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "3419935.64",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Target Price: $80,705.89"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1793211360,
+          "open_interest_fp": "100029.74",
+          "price": {
+            "close_dollars": "0.3700",
+            "high_dollars": "0.5800",
+            "low_dollars": "0.3700",
+            "mean_dollars": "0.4620",
+            "open_dollars": "0.5700"
+          },
+          "volume_fp": "150064.27",
+          "yes_ask": {
+            "close_dollars": "0.3800",
+            "high_dollars": "0.9990",
+            "low_dollars": "0.3800",
+            "open_dollars": "0.9990"
+          },
+          "yes_bid": {
+            "close_dollars": "0.3700",
+            "high_dollars": "0.5900",
+            "low_dollars": "0.0000",
+            "open_dollars": "0.0000"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26OCT281430-30"
+    },
+    "route": "/series/KXBTC15M/markets/KXBTC15M-26OCT281430-30/candlesticks"
+  },
+  "KXBTC15M-26SEP161430": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-09-16T18:30:00Z",
+      "created_time": "2026-09-15T20:01:35.847847Z",
+      "custom_strike": {
+        "round_digits": "2"
+      },
+      "event_ticker": "KXBTC15M-26SEP161430",
+      "exchange_index": 2,
+      "expected_expiration_time": "2026-09-16T18:35:00Z",
+      "expiration_value": "75855.02",
+      "floor_strike": 75770.45,
+      "last_price_dollars": "0.9990",
+      "latest_expiration_time": "2026-09-23T18:30:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Target price: TBD",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-09-16T18:35:00Z",
+      "open_interest_fp": "0.00",
+      "open_time": "2026-09-16T18:15:00Z",
+      "previous_price_dollars": "0.9990",
+      "previous_yes_ask_dollars": "1.0000",
+      "previous_yes_bid_dollars": "0.0000",
+      "price_level_structure": "tapered_deci_cent",
+      "price_ranges": [
+        {
+          "end": "0.1000",
+          "start": "0.0000",
+          "step": "0.0010"
+        },
+        {
+          "end": "0.9000",
+          "start": "0.1000",
+          "step": "0.0100"
+        },
+        {
+          "end": "1.0000",
+          "start": "0.9000",
+          "step": "0.0010"
+        }
+      ],
+      "result": "yes",
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:30 PM EDT on Sep 16, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 2:15 PM EDT on September 16, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices, rounded to the nearest 2 decimal places.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1,
+      "settlement_ts": "2026-09-16T18:30:08.475639Z",
+      "settlement_value_dollars": "1.0000",
+      "status": "finalized",
+      "strike_type": "greater_or_equal",
+      "ticker": "KXBTC15M-26SEP161430-30",
+      "title": "BTC price up in next 15 mins?",
+      "updated_time": "2026-09-16T18:30:08.527662Z",
+      "volume_24h_fp": "0.00",
+      "volume_fp": "3715653.33",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Target Price: $75,770.45"
+    },
+    "quote": {
+      "candlesticks": [
+        {
+          "end_period_ts": 1789582560,
+          "open_interest": "88996.01",
+          "price": {
+            "close": "0.5000",
+            "high": "0.5700",
+            "low": "0.4400",
+            "mean": "0.5194",
+            "open": "0.4400",
+            "previous": null
+          },
+          "volume": "143570.00",
+          "yes_ask": {
+            "close": "0.5100",
+            "high": "0.9990",
+            "low": "0.4400",
+            "open": "0.9990"
+          },
+          "yes_bid": {
+            "close": "0.5000",
+            "high": "0.5600",
+            "low": "0.0000",
+            "open": "0.0000"
+          }
+        }
+      ],
+      "ticker": "KXBTC15M-26SEP161430-30"
+    },
+    "route": "/historical/markets/KXBTC15M-26SEP161430-30/candlesticks"
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "start_utc": "2026-10-04T00:00:00+00:00",
+  "validation_start_utc": "2026-11-06T00:00:00+00:00",
+  "holdout_start_utc": "2026-11-16T00:00:00+00:00",
+  "end_utc_exclusive": "2026-12-02T00:00:00+00:00",
+  "rule_sha256": "add411f8ee38387776e65de604f13d8e536d89c51e809c1e1d28a869a8c485c9",
+  "input_sha256": {
+    "binance_btcusdt_1m.csv.gz": "9d6db2ef916e9546289db2bfe180e4bc6f3f60d2a073f07eba0351f369d9bd8c",
+    "contract_quotes.jsonl": "ea93794533aa3e1754dc67ba6e5d6fbfb02ce01412aba1d0d6d832667c301b72"
+  },
+  "trials": 30,
+  "selection": "Largest validation total net after fees and a one-cent adverse price change, with a 20-trade and five-date minimum.",
+  "activation_rule": "Pattern selected before holdout, validation and holdout positive under one-cent stress, each at least 20 trades across 5 dates, and stressed holdout positive without its best date.",
+  "picked": [
+    {
+      "name": "Wick rejection",
+      "lag": 5,
+      "cap_dollars": 0.6,
+      "validation": {
+        "n": 42,
+        "days": 11,
+        "wins": 18,
+        "mean_ask": 0.45880952380952383,
+        "net_per_contract": -0.04700952380952381,
+        "net_total": -1.9744,
+        "stressed_per_contract": -0.05706428571428571,
+        "stressed_total": -2.3967,
+        "stressed_without_best_day": -0.0863125,
+        "best_day_ct": "2026-11-08",
+        "stressed_day_bootstrap_95": [
+          -0.20508388888888887,
+          0.08806288306451611
+        ]
+      }
+    },
+    {
+      "name": "Inside bar breakout",
+      "lag": 5,
+      "cap_dollars": 0.8,
+      "validation": {
+        "n": 36,
+        "days": 10,
+        "wins": 23,
+        "mean_ask": 0.6725,
+        "net_per_contract": -0.04820833333333333,
+        "net_total": -1.7355,
+        "stressed_per_contract": -0.057958333333333334,
+        "stressed_total": -2.0865,
+        "stressed_without_best_day": -0.1037,
+        "best_day_ct": "2026-11-12",
+        "stressed_day_bootstrap_95": [
+          -0.21608302849264707,
+          0.07847082403055224
+        ]
+      }
+    },
+    {
+      "name": "Failed range sweep",
+      "lag": 9,
+      "cap_dollars": 0.6,
+      "validation": {
+        "n": 108,
+        "days": 11,
+        "wins": 40,
+        "mean_ask": 0.36259259259259263,
+        "net_per_contract": -0.006748148148148148,
+        "net_total": -0.7288,
+        "stressed_per_contract": -0.01693703703703704,
+        "stressed_total": -1.8292,
+        "stressed_without_best_day": -0.06567216494845361,
+        "best_day_ct": "2026-11-06",
+        "stressed_day_bootstrap_95": [
+          -0.11074270338131906,
+          0.10171002611185981
+        ]
+      }
+    },
+    {
+      "name": "Minute engulfing",
+      "lag": 5,
+      "cap_dollars": 0.8,
+      "validation": {
+        "n": 121,
+        "days": 11,
+        "wins": 65,
+        "mean_ask": 0.4971900826446281,
+        "net_per_contract": 0.024844628099173552,
+        "net_total": 3.0062,
+        "stressed_per_contract": 0.01484297520661157,
+        "stressed_total": 1.796,
+        "stressed_without_best_day": -0.0007017241379310346,
+        "best_day_ct": "2026-11-07",
+        "stressed_day_bootstrap_95": [
+          -0.041977674372347944,
+          0.07897202544229831
+        ]
+      }
+    },
+    {
+      "name": "Momentum control",
+      "lag": 12,
+      "cap_dollars": 0.6,
+      "validation": {
+        "n": 34,
+        "days": 11,
+        "wins": 20,
+        "mean_ask": 0.42558823529411766,
+        "net_per_contract": 0.14676176470588234,
+        "net_total": 4.9899,
+        "stressed_per_contract": 0.13666764705882353,
+        "stressed_total": 4.6467,
+        "stressed_without_best_day": 0.09699032258064516,
+        "best_day_ct": "2026-11-09",
+        "stressed_day_bootstrap_95": [
+          -0.013789292929292929,
+          0.31753929644048934
+        ]
+      }
+    }
+  ],
+  "settled_markets": 5600,
+  "decision_rows": 16746,
+  "rows_by_split_and_lag": [
+    {
+      "split": "holdout",
+      "lag": 5,
+      "n": 1520
+    },
+    {
+      "split": "holdout",
+      "lag": 9,
+      "n": 1520
+    },
+    {
+      "split": "holdout",
+      "lag": 12,
+      "n": 1499
+    },
+    {
+      "split": "training",
+      "lag": 5,
+      "n": 3128
+    },
+    {
+      "split": "training",
+      "lag": 9,
+      "n": 3128
+    },
+    {
+      "split": "training",
+      "lag": 12,
+      "n": 3103
+    },
+    {
+      "split": "validation",
+      "lag": 5,
+      "n": 952
+    },
+    {
+      "split": "validation",
+      "lag": 9,
+      "n": 952
+    },
+    {
+      "split": "validation",
+      "lag": 12,
+      "n": 944
+    }
+  ],
+  "omissions": {
+    "invalid or one-sided quote": 54
+  },
+  "results": [
+    {
+      "name": "Wick rejection",
+      "lag": 5,
+      "cap_dollars": 0.6,
+      "validation": {
+        "n": 42,
+        "days": 11,
+        "wins": 18,
+        "mean_ask": 0.45880952380952383,
+        "net_per_contract": -0.04700952380952381,
+        "net_total": -1.9744,
+        "stressed_per_contract": -0.05706428571428571,
+        "stressed_total": -2.3967,
+        "stressed_without_best_day": -0.0863125,
+        "best_day_ct": "2026-11-08",
+        "stressed_day_bootstrap_95": [
+          -0.20508388888888887,
+          0.08806288306451611
+        ]
+      },
+      "training": {
+        "n": 189,
+        "days": 33,
+        "wins": 77,
+        "mean_ask": 0.4380952380952381,
+        "net_per_contract": -0.0470941798941799,
+        "net_total": -8.9008,
+        "stressed_per_contract": -0.057169841269841266,
+        "stressed_total": -10.8051,
+        "stressed_without_best_day": -0.07292067039106145,
+        "best_day_ct": "2026-11-02",
+        "stressed_day_bootstrap_95": [
+          -0.12522911871189024,
+          0.004715435988620189
+        ]
+      },
+      "holdout": {
+        "n": 109,
+        "days": 17,
+        "wins": 48,
+        "mean_ask": 0.44321100917431194,
+        "net_per_contract": -0.019276146788990825,
+        "net_total": -2.1011,
+        "stressed_per_contract": -0.02934954128440367,
+        "stressed_total": -3.1991,
+        "stressed_without_best_day": -0.05639090909090909,
+        "best_day_ct": "2026-11-26",
+        "stressed_day_bootstrap_95": [
+          -0.12771992386211511,
+          0.06054881831775701
+        ]
+      },
+      "activation": false
+    },
+    {
+      "name": "Inside bar breakout",
+      "lag": 5,
+      "cap_dollars": 0.8,
+      "validation": {
+        "n": 36,
+        "days": 10,
+        "wins": 23,
+        "mean_ask": 0.6725,
+        "net_per_contract": -0.04820833333333333,
+        "net_total": -1.7355,
+        "stressed_per_contract": -0.057958333333333334,
+        "stressed_total": -2.0865,
+        "stressed_without_best_day": -0.1037,
+        "best_day_ct": "2026-11-12",
+        "stressed_day_bootstrap_95": [
+          -0.21608302849264707,
+          0.07847082403055224
+        ]
+      },
+      "training": {
+        "n": 94,
+        "days": 32,
+        "wins": 63,
+        "mean_ask": 0.6743617021276596,
+        "net_per_contract": -0.018935106382978722,
+        "net_total": -1.7799,
+        "stressed_per_contract": -0.028677659574468082,
+        "stressed_total": -2.6957,
+        "stressed_without_best_day": -0.056448275862068964,
+        "best_day_ct": "2026-10-31",
+        "stressed_day_bootstrap_95": [
+          -0.13348955357142855,
+          0.06966027147610404
+        ]
+      },
+      "holdout": {
+        "n": 40,
+        "days": 16,
+        "wins": 27,
+        "mean_ask": 0.68675,
+        "net_per_contract": -0.02623,
+        "net_total": -1.0492,
+        "stressed_per_contract": -0.035957499999999996,
+        "stressed_total": -1.4383,
+        "stressed_without_best_day": -0.059921621621621624,
+        "best_day_ct": "2026-11-30",
+        "stressed_day_bootstrap_95": [
+          -0.15826951648841356,
+          0.06201381395348836
+        ]
+      },
+      "activation": false
+    },
+    {
+      "name": "Failed range sweep",
+      "lag": 9,
+      "cap_dollars": 0.6,
+      "validation": {
+        "n": 108,
+        "days": 11,
+        "wins": 40,
+        "mean_ask": 0.36259259259259263,
+        "net_per_contract": -0.006748148148148148,
+        "net_total": -0.7288,
+        "stressed_per_contract": -0.01693703703703704,
+        "stressed_total": -1.8292,
+        "stressed_without_best_day": -0.06567216494845361,
+        "best_day_ct": "2026-11-06",
+        "stressed_day_bootstrap_95": [
+          -0.11074270338131906,
+          0.10171002611185981
+        ]
+      },
+      "training": {
+        "n": 298,
+        "days": 33,
+        "wins": 120,
+        "mean_ask": 0.35966442953020133,
+        "net_per_contract": 0.028237919463087246,
+        "net_total": 8.4149,
+        "stressed_per_contract": 0.018048657718120805,
+        "stressed_total": 5.3785,
+        "stressed_without_best_day": 0.006994137931034483,
+        "best_day_ct": "2026-10-18",
+        "stressed_day_bootstrap_95": [
+          -0.03927873873224201,
+          0.073980449167397
+        ]
+      },
+      "holdout": {
+        "n": 223,
+        "days": 17,
+        "wins": 89,
+        "mean_ask": 0.36748878923766815,
+        "net_per_contract": 0.0168,
+        "net_total": 3.7464,
+        "stressed_per_contract": 0.006616143497757848,
+        "stressed_total": 1.4754,
+        "stressed_without_best_day": -0.017142307692307693,
+        "best_day_ct": "2026-11-24",
+        "stressed_day_bootstrap_95": [
+          -0.057418218666369314,
+          0.07991455150345386
+        ]
+      },
+      "activation": false
+    },
+    {
+      "name": "Minute engulfing",
+      "lag": 5,
+      "cap_dollars": 0.8,
+      "validation": {
+        "n": 121,
+        "days": 11,
+        "wins": 65,
+        "mean_ask": 0.4971900826446281,
+        "net_per_contract": 0.024844628099173552,
+        "net_total": 3.0062,
+        "stressed_per_contract": 0.01484297520661157,
+        "stressed_total": 1.796,
+        "stressed_without_best_day": -0.0007017241379310346,
+        "best_day_ct": "2026-11-07",
+        "stressed_day_bootstrap_95": [
+          -0.041977674372347944,
+          0.07897202544229831
+        ]
+      },
+      "training": {
+        "n": 284,
+        "days": 33,
+        "wins": 145,
+        "mean_ask": 0.5377112676056338,
+        "net_per_contract": -0.04215316901408451,
+        "net_total": -11.9715,
+        "stressed_per_contract": -0.052094366197183106,
+        "stressed_total": -14.7948,
+        "stressed_without_best_day": -0.06006,
+        "best_day_ct": "2026-10-27",
+        "stressed_day_bootstrap_95": [
+          -0.10158176700680273,
+          -0.0032982150407441582
+        ]
+      },
+      "holdout": {
+        "n": 185,
+        "days": 17,
+        "wins": 96,
+        "mean_ask": 0.5232972972972973,
+        "net_per_contract": -0.01948864864864865,
+        "net_total": -3.6054,
+        "stressed_per_contract": -0.02944972972972973,
+        "stressed_total": -5.4482,
+        "stressed_without_best_day": -0.04283197674418605,
+        "best_day_ct": "2026-11-22",
+        "stressed_day_bootstrap_95": [
+          -0.09273280662393163,
+          0.029163176023391805
+        ]
+      },
+      "activation": false
+    },
+    {
+      "name": "Momentum control",
+      "lag": 12,
+      "cap_dollars": 0.6,
+      "validation": {
+        "n": 34,
+        "days": 11,
+        "wins": 20,
+        "mean_ask": 0.42558823529411766,
+        "net_per_contract": 0.14676176470588234,
+        "net_total": 4.9899,
+        "stressed_per_contract": 0.13666764705882353,
+        "stressed_total": 4.6467,
+        "stressed_without_best_day": 0.09699032258064516,
+        "best_day_ct": "2026-11-09",
+        "stressed_day_bootstrap_95": [
+          -0.013789292929292929,
+          0.31753929644048934
+        ]
+      },
+      "training": {
+        "n": 73,
+        "days": 29,
+        "wins": 27,
+        "mean_ask": 0.4386301369863014,
+        "net_per_contract": -0.08502465753424658,
+        "net_total": -6.2068,
+        "stressed_per_contract": -0.0951027397260274,
+        "stressed_total": -6.9425,
+        "stressed_without_best_day": -0.11521971830985915,
+        "best_day_ct": "2026-10-08",
+        "stressed_day_bootstrap_95": [
+          -0.21631692145862552,
+          0.009834012274515067
+        ]
+      },
+      "holdout": {
+        "n": 82,
+        "days": 17,
+        "wins": 37,
+        "mean_ask": 0.4268292682926829,
+        "net_per_contract": 0.008309756097560975,
+        "net_total": 0.6814,
+        "stressed_per_contract": -0.0017817073170731707,
+        "stressed_total": -0.1461,
+        "stressed_without_best_day": -0.041682191780821914,
+        "best_day_ct": "2026-11-24",
+        "stressed_day_bootstrap_95": [
+          -0.11649891002415456,
+          0.09826697399527182
+        ]
+      },
+      "activation": false
+    }
+  ]
+}

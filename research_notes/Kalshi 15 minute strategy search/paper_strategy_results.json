@@ -1,0 +1,203 @@
+{
+  "start_utc": "2026-10-04T00:00:00+00:00",
+  "end_utc_exclusive": "2026-12-02T00:00:00+00:00",
+  "train_end_utc": "2026-11-06T00:00:00+00:00",
+  "holdout_start_utc": "2026-11-16T00:00:00+00:00",
+  "official_settlements": 5600,
+  "usable_decisions": [
+    {
+      "split": "holdout",
+      "lag": 5,
+      "count": 1520
+    },
+    {
+      "split": "holdout",
+      "lag": 9,
+      "count": 1520
+    },
+    {
+      "split": "holdout",
+      "lag": 12,
+      "count": 1499
+    },
+    {
+      "split": "training",
+      "lag": 5,
+      "count": 3128
+    },
+    {
+      "split": "training",
+      "lag": 9,
+      "count": 3128
+    },
+    {
+      "split": "training",
+      "lag": 12,
+      "count": 3103
+    },
+    {
+      "split": "validation",
+      "lag": 5,
+      "count": 952
+    },
+    {
+      "split": "validation",
+      "lag": 9,
+      "count": 952
+    },
+    {
+      "split": "validation",
+      "lag": 12,
+      "count": 944
+    }
+  ],
+  "exclusions": {
+    "crossed_or_one_sided_12m": 54
+  },
+  "market_mid_brier": {
+    "holdout": 0.14327563472130425,
+    "training": 0.144810283443744,
+    "validation": 0.13782445531952248
+  },
+  "fitted_parameters": {
+    "5": {
+      "calibrated_bitcoin": [
+        -0.40731993691446444,
+        0.4196235217471495,
+        0.5688434653041642,
+        0.36667114958536373
+      ],
+      "market_residual": [
+        -0.0855323311877326,
+        0.010602726834745413,
+        0.03736217036197648,
+        0.018366942736522195
+      ]
+    },
+    "9": {
+      "calibrated_bitcoin": [
+        -0.9483049155325343,
+        0.9058201791503063,
+        0.3114313484703647,
+        1.058950131715968
+      ],
+      "market_residual": [
+        -0.09685716373171112,
+        0.020389970369512175,
+        0.023802378989782314,
+        0.0395292081843705
+      ]
+    },
+    "12": {
+      "calibrated_bitcoin": [
+        -1.3895996062418652,
+        0.9903126969323979,
+        0.33765293126798285,
+        1.3983317726191673
+      ],
+      "market_residual": [
+        -0.025294010823319373,
+        0.008514474122990098,
+        0.08002920184041508,
+        0.03250277454873836
+      ]
+    }
+  },
+  "strategies": {
+    "Strike and volatility": {
+      "parameters": {
+        "name": "Strike and volatility",
+        "lag": 12,
+        "edge": 0.03
+      },
+      "validation": {
+        "n": 388,
+        "days": 11,
+        "wins": 197,
+        "mean_ask": 0.48723453608247425,
+        "net": 0.007981958762886598,
+        "stressed_net": -0.0020306701030927826,
+        "stressed_total": -0.7878999999999997,
+        "without_best_day": -0.009545772594752188,
+        "day_block_90_ci_stressed": [
+          -0.022417430328148445,
+          0.018565342291255754
+        ]
+      },
+      "holdout": {
+        "n": 660,
+        "days": 17,
+        "wins": 338,
+        "mean_ask": 0.5076924242424242,
+        "net": -0.007875303030303033,
+        "stressed_net": -0.017856969696969694,
+        "stressed_total": -11.785599999999999,
+        "without_best_day": -0.027207730263157898,
+        "day_block_90_ci_stressed": [
+          -0.04035751816805844,
+          0.004657366157609073
+        ]
+      },
+      "activation": false
+    },
+    "Calibrated Bitcoin": {
+      "parameters": {
+        "name": "Calibrated Bitcoin",
+        "lag": 5,
+        "edge": 0.1
+      },
+      "validation": {
+        "n": 388,
+        "days": 11,
+        "wins": 122,
+        "mean_ask": 0.30626288659793816,
+        "net": -0.0053628865979381485,
+        "stressed_net": -0.01562706185567011,
+        "stressed_total": -6.063300000000003,
+        "without_best_day": -0.021171181556195972,
+        "day_block_90_ci_stressed": [
+          -0.03097848522143928,
+          -0.0010793580800231375
+        ]
+      },
+      "holdout": {
+        "n": 609,
+        "days": 17,
+        "wins": 194,
+        "mean_ask": 0.3046633825944171,
+        "net": 0.0003451559934318532,
+        "stressed_net": -0.009918390804597704,
+        "stressed_total": -6.040300000000002,
+        "without_best_day": -0.018716579406631764,
+        "day_block_90_ci_stressed": [
+          -0.040843324380407116,
+          0.02140238752436246
+        ]
+      },
+      "activation": false
+    },
+    "Market-residual correction": {
+      "activation": false,
+      "reason": "Too few validation entries across days"
+    },
+    "Binance-fed Moss": {
+      "activation": false,
+      "reason": "Too few validation entries across days"
+    }
+  },
+  "activation_rule": "Positive validation and holdout after modeled fees and one cent price stress, with 20+ entries across 5+ days in each and positive holdout after removing its best day.",
+  "unfiltered_moss_plus_5m_baseline": {
+    "n": 37,
+    "days": 5,
+    "wins": 18,
+    "mean_ask": 0.47332432432432425,
+    "net": 0.001335135135135159,
+    "stressed_net": -0.008705405405405401,
+    "stressed_total": -0.32209999999999983,
+    "without_best_day": -0.0490095238095238,
+    "day_block_90_ci_stressed": [
+      -0.12726,
+      0.05029565217391305
+    ]
+  }
+}

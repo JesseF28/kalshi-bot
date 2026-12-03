@@ -1,0 +1,599 @@
+{
+  "summary": {
+    "escalation": {
+      "events": 7,
+      "median_event_bar_bp": -108.0893151606177,
+      "median_absolute_event_bar_bp": 108.0893151606177,
+      "median_matched_absolute_event_bar_bp": 10.774661233897142,
+      "median_absolute_next_bar_bp": 58.196844817742786,
+      "median_matched_absolute_next_bar_bp": 9.78811612071362,
+      "event_bar_up_count": 2,
+      "next_bar_up_count": 2,
+      "event_larger_than_control_median_count": 7,
+      "next_larger_than_control_median_count": 6,
+      "after_bar_momentum_wins": 5,
+      "after_bar_momentum_mean_bp": 62.04579787131197,
+      "after_bar_momentum_median_bp": 26.91589689734153,
+      "after_bar_momentum_net_mean_at_2bp": 60.04579787131197,
+      "after_bar_reversal_wins": 2,
+      "after_bar_reversal_net_mean_at_2bp": -64.04579787131198,
+      "after_bar_momentum_leave_one_out_mean_range_bp": [
+        14.634051399869946,
+        83.45560593099951
+      ]
+    },
+    "relief": {
+      "events": 3,
+      "median_event_bar_bp": 156.04858834900926,
+      "median_absolute_event_bar_bp": 156.04858834900926,
+      "median_matched_absolute_event_bar_bp": 10.808110560914796,
+      "median_absolute_next_bar_bp": 63.04745440348647,
+      "median_matched_absolute_next_bar_bp": 9.960754739428147,
+      "event_bar_up_count": 3,
+      "next_bar_up_count": 3,
+      "event_larger_than_control_median_count": 3,
+      "next_larger_than_control_median_count": 2,
+      "after_bar_momentum_wins": 3,
+      "after_bar_momentum_mean_bp": 61.98760388806365,
+      "after_bar_momentum_median_bp": 63.04745440348647,
+      "after_bar_momentum_net_mean_at_2bp": 59.98760388806365,
+      "after_bar_reversal_wins": 0,
+      "after_bar_reversal_net_mean_at_2bp": -63.98760388806365,
+      "after_bar_momentum_leave_one_out_mean_range_bp": [
+        39.82418637792363,
+        84.6809466559151
+      ]
+    },
+    "all": {
+      "events": 10,
+      "median_event_bar_bp": -19.9123473360141,
+      "median_absolute_event_bar_bp": 117.59334145737986,
+      "median_matched_absolute_event_bar_bp": 10.79138589740597,
+      "median_absolute_next_bar_bp": 60.62214961061463,
+      "median_matched_absolute_next_bar_bp": 9.848613173278897,
+      "event_bar_up_count": 5,
+      "next_bar_up_count": 5,
+      "event_larger_than_control_median_count": 10,
+      "next_larger_than_control_median_count": 8,
+      "after_bar_momentum_wins": 8,
+      "after_bar_momentum_mean_bp": 62.028339676337474,
+      "after_bar_momentum_median_bp": 42.556370857542156,
+      "after_bar_momentum_net_mean_at_2bp": 60.028339676337474,
+      "after_bar_reversal_wins": 2,
+      "after_bar_reversal_net_mean_at_2bp": -64.02833967633748,
+      "after_bar_momentum_leave_one_out_mean_range_bp": [
+        30.418568895934513,
+        76.29960525002087
+      ]
+    },
+    "all_with_alternate_anchors": {
+      "events": 10,
+      "median_event_bar_bp": 30.44478234837,
+      "median_absolute_event_bar_bp": 109.20315638586587,
+      "median_matched_absolute_event_bar_bp": 9.691738857604548,
+      "median_absolute_next_bar_bp": 47.21012236097721,
+      "median_matched_absolute_next_bar_bp": 11.413843659397184,
+      "event_bar_up_count": 7,
+      "next_bar_up_count": 3,
+      "event_larger_than_control_median_count": 8,
+      "next_larger_than_control_median_count": 8,
+      "after_bar_momentum_wins": 6,
+      "after_bar_momentum_mean_bp": 34.28050071484767,
+      "after_bar_momentum_median_bp": 37.39888158505178,
+      "after_bar_momentum_net_mean_at_2bp": 32.28050071484767,
+      "after_bar_reversal_wins": 4,
+      "after_bar_reversal_net_mean_at_2bp": -36.28050071484767,
+      "after_bar_momentum_leave_one_out_mean_range_bp": [
+        26.079521331984335,
+        42.114267450298705
+      ]
+    }
+  },
+  "events": [
+    {
+      "event": "Russia announces invasion of Ukraine",
+      "category": "escalation",
+      "timestamp_utc": "2022-02-24T03:00:00Z",
+      "anchor": "Approximately 03:00 GMT public televised announcement. Compare adjacent earlier candle due to rounded dispatch time.",
+      "sources": [
+        "https://www.aljazeera.com/news/2022/2/24/timeline-putin-attacks-ukraine-how-it-happened"
+      ],
+      "alternate_utc": "2022-02-24T02:59:00Z",
+      "primary": {
+        "candle_open_utc": "2022-02-24T03:00:00+00:00",
+        "timestamp_central": "2022-02-23T21:00:00-06:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -277.3261870281241,
+          "event_bar_bp": -108.0893151606177,
+          "event_range_bp": 226.76081376083346,
+          "event_volume_btc": 4742.5454,
+          "next_bar_bp": -26.91589689734153,
+          "next_hour_bp": -209.21798415268645
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 26.014753742001908,
+          "event_bar_bp": -11.66299511573543,
+          "event_range_bp": 37.799193030034765,
+          "event_volume_btc": 284.37681,
+          "next_bar_bp": -4.190816463028324,
+          "next_hour_bp": -22.109242436115228,
+          "abs_event_bar_bp": 16.095563866108662,
+          "abs_next_bar_bp": 16.130863874582737
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 5
+      },
+      "alternate": {
+        "candle_open_utc": "2022-02-24T02:45:00+00:00",
+        "timestamp_central": "2022-02-23T20:59:00-06:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": 21.601791256968816,
+          "event_bar_bp": -281.5003178639552,
+          "event_range_bp": 329.4246263892009,
+          "event_volume_btc": 3358.23667,
+          "next_bar_bp": -108.0893151606177,
+          "next_hour_bp": -275.02636053190923
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -0.07857588036785934,
+          "event_bar_bp": 5.925471527613579,
+          "event_range_bp": 35.79884114327414,
+          "event_volume_btc": 327.16069500000003,
+          "next_bar_bp": -11.66299511573543,
+          "next_hour_bp": -20.27341988441289,
+          "abs_event_bar_bp": 16.25305116144726,
+          "abs_next_bar_bp": 16.095563866108662
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      }
+    },
+    {
+      "event": "October 7 attacks begin in Israel",
+      "category": "escalation",
+      "timestamp_utc": "2023-10-07T03:29:00Z",
+      "anchor": "Public rocket sirens at 06:29 Israel daylight time. This marker precedes wider reporting of the full attack.",
+      "sources": [
+        "https://ynet-pic1.yit.co.il/picserver6/wcm_upload_files/2025/03/19/B1kdBS00hJg/The_7_October_Parliamentary_Commission_Report___The_Roberts_Report_.pdf#page=20",
+        "https://www.timesofisrael.com/liveblog-october-7-2023/"
+      ],
+      "alternate_utc": "2023-10-07T03:31:00Z",
+      "primary": {
+        "candle_open_utc": "2023-10-07T03:15:00+00:00",
+        "timestamp_central": "2023-10-06T22:29:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": 6.7952648413216465,
+          "event_bar_bp": 6.955573960338857,
+          "event_range_bp": 11.302712973844109,
+          "event_volume_btc": 102.99942,
+          "next_bar_bp": 2.42559305212664,
+          "next_hour_bp": 2.533078711748349
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -5.914626477606655,
+          "event_bar_bp": 2.8140744142102214,
+          "event_range_bp": 8.840416522966077,
+          "event_volume_btc": 101.76914,
+          "next_bar_bp": -2.4261182834872663,
+          "next_hour_bp": -0.4890803276419442,
+          "abs_event_bar_bp": 5.541414860200655,
+          "abs_next_bar_bp": 6.404309124982688
+        },
+        "matched_abs_event_top_rank": 6,
+        "matched_abs_next_top_rank": 15
+      },
+      "alternate": {
+        "candle_open_utc": "2023-10-07T03:30:00+00:00",
+        "timestamp_central": "2023-10-06T22:31:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": 1.5301133108036602,
+          "event_bar_bp": 2.42559305212664,
+          "event_range_bp": 12.242647335440893,
+          "event_volume_btc": 169.08674,
+          "next_bar_bp": -6.11444872531508,
+          "next_hour_bp": 3.947347683244118
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 0.2742200609345824,
+          "event_bar_bp": -2.4261182834872663,
+          "event_range_bp": 12.911319419645073,
+          "event_volume_btc": 131.01718499999998,
+          "next_bar_bp": 2.194138998934392,
+          "next_hour_bp": -0.5046502387756613,
+          "abs_event_bar_bp": 6.404309124982688,
+          "abs_next_bar_bp": 4.641989267971658
+        },
+        "matched_abs_event_top_rank": 15,
+        "matched_abs_next_top_rank": 5
+      }
+    },
+    {
+      "event": "Iran launches drones toward Israel",
+      "category": "escalation",
+      "timestamp_utc": "2024-04-13T19:48:00Z",
+      "anchor": "Times of Israel public report at 22:48 Israel daylight time citing Axios. Alternate 23:12 liveblog report of IDF confirmation.",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog-april-13-2024/"
+      ],
+      "alternate_utc": "2024-04-13T20:12:00Z",
+      "primary": {
+        "candle_open_utc": "2024-04-13T19:45:00+00:00",
+        "timestamp_central": "2024-04-13T14:48:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -52.54378648874125,
+          "event_bar_bp": -299.91970500309884,
+          "event_range_bp": 480.71521871133837,
+          "event_volume_btc": 5158.3422,
+          "next_bar_bp": -346.5162766999641,
+          "next_hour_bp": -458.72531043938625
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 0.46709664683008967,
+          "event_bar_bp": 3.5009963440424396,
+          "event_range_bp": 14.289249359270562,
+          "event_volume_btc": 116.35752,
+          "next_bar_bp": 0.1703714486145369,
+          "next_hour_bp": 5.202195727470604,
+          "abs_event_bar_bp": 6.276770186829372,
+          "abs_next_bar_bp": 7.53556601950478
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      },
+      "alternate": {
+        "candle_open_utc": "2024-04-13T20:00:00+00:00",
+        "timestamp_central": "2024-04-13T15:12:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -352.64912717755226,
+          "event_bar_bp": -346.5162766999641,
+          "event_range_bp": 691.2777113700064,
+          "event_volume_btc": 8491.63012,
+          "next_bar_bp": -71.39773599386112,
+          "next_hour_bp": -74.18457405986234
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -5.505201413202876,
+          "event_bar_bp": 0.1703714486145369,
+          "event_range_bp": 12.541636660500233,
+          "event_volume_btc": 142.30864,
+          "next_bar_bp": -3.3753839938399643,
+          "next_hour_bp": -4.100282513800346,
+          "abs_event_bar_bp": 7.53556601950478,
+          "abs_next_bar_bp": 12.86693257936622
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      }
+    },
+    {
+      "event": "Iran launches ballistic missiles toward Israel",
+      "category": "escalation",
+      "timestamp_utc": "2024-10-01T16:34:00Z",
+      "anchor": "16:34 UTC liveblog report of IDF confirming attack. Alternate 13:45 UTC earlier US warning of an imminent launch.",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog-october-1-2024/"
+      ],
+      "alternate_utc": "2024-10-01T13:45:00Z",
+      "primary": {
+        "candle_open_utc": "2024-10-01T16:30:00+00:00",
+        "timestamp_central": "2024-10-01T11:34:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -7.121784274709553,
+          "event_bar_bp": -46.78026863236706,
+          "event_range_bp": 69.1080539947042,
+          "event_volume_btc": 1162.72633,
+          "next_bar_bp": 66.41305048681323,
+          "next_hour_bp": -35.91785414920334
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 22.887035021280646,
+          "event_bar_bp": 4.962915058137618,
+          "event_range_bp": 45.195847494892135,
+          "event_volume_btc": 407.98173499999996,
+          "next_bar_bp": -3.9117785227499313,
+          "next_hour_bp": 13.829985907335418,
+          "abs_event_bar_bp": 12.583722192644476,
+          "abs_next_bar_bp": 9.909110225844175
+        },
+        "matched_abs_event_top_rank": 4,
+        "matched_abs_next_top_rank": 3
+      },
+      "alternate": {
+        "candle_open_utc": "2024-10-01T13:45:00+00:00",
+        "timestamp_central": "2024-10-01T08:45:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -130.7180604844327,
+          "event_bar_bp": 12.228057898373557,
+          "event_range_bp": 69.89427890536248,
+          "event_volume_btc": 1064.9931,
+          "next_bar_bp": -24.938441275841328,
+          "next_hour_bp": -42.75706732329354
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 23.404909463838884,
+          "event_bar_bp": 19.86477849174051,
+          "event_range_bp": 64.81008741785143,
+          "event_volume_btc": 829.43273,
+          "next_bar_bp": -15.470179454008527,
+          "next_hour_bp": -41.64266770348535,
+          "abs_event_bar_bp": 27.58657423392541,
+          "abs_next_bar_bp": 45.66936497789609
+        },
+        "matched_abs_event_top_rank": 14,
+        "matched_abs_next_top_rank": 13
+      }
+    },
+    {
+      "event": "Israel announces strikes on Iran",
+      "category": "escalation",
+      "timestamp_utc": "2025-06-13T00:11:00Z",
+      "anchor": "03:11 Israel daylight time liveblog report of Israel's defense minister's announcement. The nationwide emergency directive effective 03:00 local is in the same quarter-hour.",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog-june-13-2025/",
+        "https://www.gov.il/en/pages/update-for-tourists"
+      ],
+      "alternate_utc": "2025-06-13T00:00:00Z",
+      "primary": {
+        "candle_open_utc": "2025-06-13T00:00:00+00:00",
+        "timestamp_central": "2025-06-12T19:11:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -20.677927398528027,
+          "event_bar_bp": -127.09736775414204,
+          "event_range_bp": 158.97731641676182,
+          "event_volume_btc": 2302.5461,
+          "next_bar_bp": -58.196844817742786,
+          "next_hour_bp": -136.33068107446468
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 2.877211350647002,
+          "event_bar_bp": -4.485865808769862,
+          "event_range_bp": 23.54390352655833,
+          "event_volume_btc": 207.335865,
+          "next_bar_bp": -9.750979733641474,
+          "next_hour_bp": -15.829881203811567,
+          "abs_event_bar_bp": 11.895472376089455,
+          "abs_next_bar_bp": 17.410575378524197
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      },
+      "alternate": {
+        "candle_open_utc": "2025-06-13T00:00:00+00:00",
+        "timestamp_central": "2025-06-12T19:00:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -20.677927398528027,
+          "event_bar_bp": -127.09736775414204,
+          "event_range_bp": 158.97731641676182,
+          "event_volume_btc": 2302.5461,
+          "next_bar_bp": -58.196844817742786,
+          "next_hour_bp": -136.33068107446468
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 2.877211350647002,
+          "event_bar_bp": -4.485865808769862,
+          "event_range_bp": 23.54390352655833,
+          "event_volume_btc": 207.335865,
+          "next_bar_bp": -9.750979733641474,
+          "next_hour_bp": -15.829881203811567,
+          "abs_event_bar_bp": 11.895472376089455,
+          "abs_next_bar_bp": 17.410575378524197
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      }
+    },
+    {
+      "event": "U.S. announces strikes on Iranian nuclear sites",
+      "category": "escalation",
+      "timestamp_utc": "2025-06-21T23:50:00Z",
+      "anchor": "Trump Truth Social post at 19:50 EDT, as recorded by a House filing. Time is announcement, not physical onset.",
+      "sources": [
+        "https://docs.house.gov/billsthisweek/20250623/Al%20Green%20Impeachment%206.24.pdf#page=3",
+        "https://truthsocial.com/@realDonaldTrump/posts/114724035571020048"
+      ],
+      "primary": {
+        "candle_open_utc": "2025-06-21T23:45:00+00:00",
+        "timestamp_central": "2025-06-21T18:50:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -47.850880229608485,
+          "event_bar_bp": 91.30894501758968,
+          "event_range_bp": 147.217464861924,
+          "event_volume_btc": 805.59095,
+          "next_bar_bp": -13.565410582567772,
+          "next_hour_bp": 71.6784035099094
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -9.809331044589587,
+          "event_bar_bp": 0.30661067140225207,
+          "event_range_bp": 7.78231039303412,
+          "event_volume_btc": 46.725970000000004,
+          "next_bar_bp": -2.846548375622371,
+          "next_hour_bp": 2.6367940800475775,
+          "abs_event_bar_bp": 2.922934204686034,
+          "abs_next_bar_bp": 9.78811612071362
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 4
+      }
+    },
+    {
+      "event": "U.S. and Israel begin strikes on Iran",
+      "category": "escalation",
+      "timestamp_utc": "2026-02-28T06:15:00Z",
+      "anchor": "CENTCOM reports physical onset at 01:15 EST. CNN reporting places public emergency sirens and Israeli announcement around 08:15 Israel standard time. Alternate approximately 02:30 EST U.S. presidential confirmation.",
+      "sources": [
+        "https://www.centcom.mil/OPERATIONS-AND-EXERCISES/EPIC-FURY/",
+        "https://transcripts.cnn.com/show/ctmo/date/2026-02-28/segment/01",
+        "https://www.youtube.com/watch?v=f8-bBDBps-Y"
+      ],
+      "alternate_utc": "2026-02-28T07:30:00Z",
+      "primary": {
+        "candle_open_utc": "2026-02-28T06:15:00+00:00",
+        "timestamp_central": "2026-02-28T00:15:00-06:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -34.927150530312815,
+          "event_bar_bp": -140.8930059047564,
+          "event_range_bp": 171.51397515527967,
+          "event_volume_btc": 1108.86586,
+          "next_bar_bp": -80.24443470138975,
+          "next_hour_bp": -163.75198408058455
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -6.0916903404550915,
+          "event_bar_bp": -1.46323577703944,
+          "event_range_bp": 14.834787926222281,
+          "event_volume_btc": 110.813445,
+          "next_bar_bp": 0.5087508480561276,
+          "next_hour_bp": -3.7174215887186834,
+          "abs_event_bar_bp": 10.774661233897142,
+          "abs_next_bar_bp": 3.6734382124420373
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      },
+      "alternate": {
+        "candle_open_utc": "2026-02-28T07:30:00+00:00",
+        "timestamp_central": "2026-02-28T01:30:00-06:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -163.75198408058455,
+          "event_bar_bp": 85.5637874855253,
+          "event_range_bp": 135.52058696228553,
+          "event_volume_btc": 700.08225,
+          "next_bar_bp": -36.22339990421164,
+          "next_hour_bp": -69.65089784201962
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -3.7174215887186834,
+          "event_bar_bp": 3.0333568579665737,
+          "event_range_bp": 12.021774416991482,
+          "event_volume_btc": 111.30748,
+          "next_bar_bp": 2.656546403176918,
+          "next_hour_bp": 1.0119293220800518,
+          "abs_event_bar_bp": 5.63743499137348,
+          "abs_next_bar_bp": 5.113636550287959
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 2
+      }
+    },
+    {
+      "event": "U.S. announces 90-day pause on most reciprocal tariffs",
+      "category": "relief",
+      "timestamp_utc": "2025-04-09T17:18:00Z",
+      "anchor": "13:18 EDT presidential social media post, timing confirmed by U.S. Trade Representative's Senate response. Excludes tariffs on China, which the same announcement raised.",
+      "sources": [
+        "https://www.finance.senate.gov/imo/media/doc/responses_to_questions_for_the_record_to_jamieson_greer2.pdf#page=19",
+        "https://www.govinfo.gov/content/pkg/DCPD-202500452/html/DCPD-202500452.htm"
+      ],
+      "primary": {
+        "candle_open_utc": "2025-04-09T17:15:00+00:00",
+        "timestamp_central": "2025-04-09T12:18:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": 95.55049331940069,
+          "event_bar_bp": 295.10088657902725,
+          "event_range_bp": 463.6201498544934,
+          "event_volume_btc": 7002.76251,
+          "next_bar_bp": 16.60091835236077,
+          "next_hour_bp": 217.86957644458704
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 5.086624445456156,
+          "event_bar_bp": -11.315134686379903,
+          "event_range_bp": 34.503611762138895,
+          "event_volume_btc": 245.77635499999997,
+          "next_bar_bp": -13.617941036132564,
+          "next_hour_bp": -7.44777430953969,
+          "abs_event_bar_bp": 19.441624120811742,
+          "abs_next_bar_bp": 20.580456865724738
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 10
+      }
+    },
+    {
+      "event": "U.S. announces Israel\u2013Iran ceasefire",
+      "category": "relief",
+      "timestamp_utc": "2025-06-23T22:02:00Z",
+      "anchor": "Complete and total ceasefire social media post at 18:02 EDT as reported by Al-Monitor. Earlier peace messaging and reports may already have moved the market.",
+      "sources": [
+        "https://www.al-monitor.com/originals/2025/06/trump-announces-iran-israel-ceasefire-irgc-targets-qatars-al-udeid",
+        "https://www.washingtonpost.com/politics/interactive/2025/trump-iran-strikes-timeline/"
+      ],
+      "primary": {
+        "candle_open_utc": "2025-06-23T22:00:00+00:00",
+        "timestamp_central": "2025-06-23T17:02:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": -3.3236938500091906,
+          "event_bar_bp": 156.04858834900926,
+          "event_range_bp": 178.34931867885206,
+          "event_volume_btc": 1418.91595,
+          "next_bar_bp": 63.04745440348647,
+          "next_hour_bp": -5.881859225793651
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": 5.646913237165041,
+          "event_bar_bp": 8.908068885413734,
+          "event_range_bp": 26.235891050869764,
+          "event_volume_btc": 136.2804,
+          "next_bar_bp": 2.576455345142392,
+          "next_hour_bp": 6.229137156521514,
+          "abs_event_bar_bp": 10.808110560914796,
+          "abs_next_bar_bp": 9.960754739428147
+        },
+        "matched_abs_event_top_rank": 1,
+        "matched_abs_next_top_rank": 1
+      }
+    },
+    {
+      "event": "U.S. announces two-week Iran ceasefire",
+      "category": "relief",
+      "timestamp_utc": "2026-04-07T22:32:00Z",
+      "anchor": "Presidential Truth Social statement around 18:32 EDT, archived by the American Presidency Project. Previously stated deadline was 20:00 EDT so negotiations were publicly anticipated.",
+      "sources": [
+        "https://www.presidency.ucsb.edu/documents/statement-united-states-military-operations-iran-0",
+        "https://www.youtube.com/watch?v=uOl_T-tLMPs",
+        "https://www.wxxinews.org/npr-news/2026-04-07/in-a-stark-reversal-president-trump-announces-two-week-ceasefire-with-iran"
+      ],
+      "primary": {
+        "candle_open_utc": "2026-04-07T22:30:00+00:00",
+        "timestamp_central": "2026-04-07T17:32:00-05:00",
+        "matched_windows": 16,
+        "observed": {
+          "prior_hour_bp": 118.88474743493305,
+          "event_bar_bp": 48.661506798366446,
+          "event_range_bp": 125.01693467235286,
+          "event_volume_btc": 1287.17243,
+          "next_bar_bp": 106.31443890834369,
+          "next_hour_bp": 176.67727173097393
+        },
+        "matched_control_medians": {
+          "prior_hour_bp": -14.60813551348583,
+          "event_bar_bp": 0.6251059999562436,
+          "event_range_bp": 27.59273618019531,
+          "event_volume_btc": 102.312685,
+          "next_bar_bp": -1.0528701094286719,
+          "next_hour_bp": 18.222161765407698,
+          "abs_event_bar_bp": 8.5753671542943,
+          "abs_next_bar_bp": 7.706571966586417
+        },
+        "matched_abs_event_top_rank": 3,
+        "matched_abs_next_top_rank": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+{
+  "nominal_widths_bp": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    85,
+    100,
+    125
+  ],
+  "quiet_cutoff_bp": 20,
+  "entry_offset_minutes": 1,
+  "first_utc": "2026-10-04T00:00:00+00:00",
+  "holdout_start_utc": "2026-11-01T00:00:00+00:00",
+  "end_utc_exclusive": "2026-12-02T00:00:00+00:00",
+  "prior_replay_hours_excluded_from_holdout": 140,
+  "selected_sample_counts": {
+    "validation": 145,
+    "fresh_holdout": 158
+  },
+  "selected_width_bp": 15,
+  "frozen_width_passed": false,
+  "validation": {
+    "10": {
+      "eligible": 145,
+      "n": 136,
+      "coverage": {
+        "scored": 136,
+        "no_event": 5,
+        "no_two_sided_quote": 1,
+        "no_strike_pair": 3
+      },
+      "days": 29,
+      "hits": 62,
+      "hit_rate": 0.45588235294117646,
+      "mean_entry_debit": 1.509564705882353,
+      "mean_economic_debit": 0.509564705882353,
+      "mean_fee": 0.022505882352941178,
+      "mean_halfwidth_bp": 16.28544457889515,
+      "mean_net": -0.05368235294117647,
+      "mean_net_stressed": -0.07298602941176471,
+      "total_net_stressed": -9.926100000000002,
+      "stressed_without_best_day": -0.08645419847328244,
+      "stressed_day_bootstrap_90_ci": [
+        -0.13235695214041535,
+        -0.011746684299619135
+      ]
+    },
+    "15": {
+      "eligible": 145,
+      "n": 131,
+      "coverage": {
+        "scored": 131,
+        "no_strike_pair": 8,
+        "no_event": 5,
+        "no_two_sided_quote": 1
+      },
+      "days": 29,
+      "hits": 78,
+      "hit_rate": 0.5954198473282443,
+      "mean_entry_debit": 1.603224427480916,
+      "mean_economic_debit": 0.6032244274809161,
+      "mean_fee": 0.01971297709923664,
+      "mean_halfwidth_bp": 20.75952564022357,
+      "mean_net": -0.007804580152671757,
+      "mean_net_stressed": -0.02696946564885496,
+      "total_net_stressed": -3.533,
+      "stressed_without_best_day": -0.04283700787401575,
+      "stressed_day_bootstrap_90_ci": [
+        -0.08874672527472528,
+        0.037930024830426345
+      ]
+    },
+    "20": {
+      "eligible": 145,
+      "n": 131,
+      "coverage": {
+        "scored": 131,
+        "no_strike_pair": 7,
+        "no_event": 5,
+        "no_two_sided_quote": 2
+      },
+      "days": 29,
+      "hits": 89,
+      "hit_rate": 0.6793893129770993,
+      "mean_entry_debit": 1.6994656488549618,
+      "mean_economic_debit": 0.6994656488549618,
+      "mean_fee": 0.016259541984732822,
+      "mean_halfwidth_bp": 26.347208053156123,
+      "mean_net": -0.020076335877862596,
+      "mean_net_stressed": -0.039097709923664126,
+      "total_net_stressed": -5.1218,
+      "stressed_without_best_day": -0.05170236220472441,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09753103053435114,
+        0.018302466183574853
+      ]
+    },
+    "25": {
+      "eligible": 145,
+      "n": 130,
+      "coverage": {
+        "scored": 130,
+        "no_two_sided_quote": 2,
+        "no_strike_pair": 8,
+        "no_event": 5
+      },
+      "days": 29,
+      "hits": 98,
+      "hit_rate": 0.7538461538461538,
+      "mean_entry_debit": 1.7673446153846153,
+      "mean_economic_debit": 0.7673446153846153,
+      "mean_fee": 0.013498461538461539,
+      "mean_halfwidth_bp": 31.040523927955316,
+      "mean_net": -0.013498461538461537,
+      "mean_net_stressed": -0.03242,
+      "total_net_stressed": -4.2146,
+      "stressed_without_best_day": -0.04199047619047619,
+      "stressed_day_bootstrap_90_ci": [
+        -0.08464558887677208,
+        0.018791157188684716
+      ]
+    },
+    "30": {
+      "eligible": 145,
+      "n": 136,
+      "coverage": {
+        "scored": 136,
+        "no_two_sided_quote": 2,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 29,
+      "hits": 108,
+      "hit_rate": 0.7941176470588235,
+      "mean_entry_debit": 1.8290992647058824,
+      "mean_economic_debit": 0.8290992647058824,
+      "mean_fee": 0.010496323529411766,
+      "mean_halfwidth_bp": 36.67878837101449,
+      "mean_net": -0.034981617647058816,
+      "mean_net_stressed": -0.05380882352941177,
+      "total_net_stressed": -7.3180000000000005,
+      "stressed_without_best_day": -0.06355954198473283,
+      "stressed_day_bootstrap_90_ci": [
+        -0.1056390961328976,
+        -0.0038022898414685415
+      ]
+    },
+    "35": {
+      "eligible": 145,
+      "n": 129,
+      "coverage": {
+        "scored": 129,
+        "no_two_sided_quote": 9,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 29,
+      "hits": 107,
+      "hit_rate": 0.8294573643410853,
+      "mean_entry_debit": 1.8662891472868215,
+      "mean_economic_debit": 0.8662891472868217,
+      "mean_fee": 0.008614728682170543,
+      "mean_halfwidth_bp": 41.47428527655817,
+      "mean_net": -0.03683178294573644,
+      "mean_net_stressed": -0.055600000000000004,
+      "total_net_stressed": -7.1724000000000006,
+      "stressed_without_best_day": -0.06491532258064515,
+      "stressed_day_bootstrap_90_ci": [
+        -0.0982615873015873,
+        -0.012522573371510418
+      ]
+    },
+    "40": {
+      "eligible": 145,
+      "n": 120,
+      "coverage": {
+        "scored": 120,
+        "no_two_sided_quote": 17,
+        "no_event": 5,
+        "no_strike_pair": 3
+      },
+      "days": 29,
+      "hits": 102,
+      "hit_rate": 0.85,
+      "mean_entry_debit": 1.8871233333333335,
+      "mean_economic_debit": 0.8871233333333333,
+      "mean_fee": 0.007456666666666667,
+      "mean_halfwidth_bp": 45.43779100578378,
+      "mean_net": -0.037123333333333335,
+      "mean_net_stressed": -0.055860833333333325,
+      "total_net_stressed": -6.703299999999999,
+      "stressed_without_best_day": -0.06361217391304348,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10397358529250955,
+        -0.00882424039005092
+      ]
+    },
+    "45": {
+      "eligible": 145,
+      "n": 95,
+      "coverage": {
+        "no_two_sided_quote": 44,
+        "scored": 95,
+        "no_event": 5,
+        "no_strike_pair": 1
+      },
+      "days": 28,
+      "hits": 83,
+      "hit_rate": 0.8736842105263158,
+      "mean_entry_debit": 1.9055115789473682,
+      "mean_economic_debit": 0.9055115789473686,
+      "mean_fee": 0.006353684210526315,
+      "mean_halfwidth_bp": 51.97526510218722,
+      "mean_net": -0.03182736842105264,
+      "mean_net_stressed": -0.05053578947368421,
+      "total_net_stressed": -4.8008999999999995,
+      "stressed_without_best_day": -0.05824175824175823,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10409398108747046,
+        0.0007317621816168003
+      ]
+    },
+    "50": {
+      "eligible": 145,
+      "n": 75,
+      "coverage": {
+        "no_two_sided_quote": 63,
+        "scored": 75,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 24,
+      "hits": 67,
+      "hit_rate": 0.8933333333333333,
+      "mean_entry_debit": 1.9126319999999999,
+      "mean_economic_debit": 0.912632,
+      "mean_fee": 0.005965333333333334,
+      "mean_halfwidth_bp": 55.93130427400579,
+      "mean_net": -0.019298666666666676,
+      "mean_net_stressed": -0.037995999999999995,
+      "total_net_stressed": -2.8496999999999995,
+      "stressed_without_best_day": -0.04622535211267605,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09742379623044096,
+        0.016450149549549528
+      ]
+    },
+    "55": {
+      "eligible": 145,
+      "n": 60,
+      "coverage": {
+        "no_two_sided_quote": 79,
+        "scored": 60,
+        "no_event": 5,
+        "no_strike_pair": 1
+      },
+      "days": 23,
+      "hits": 54,
+      "hit_rate": 0.9,
+      "mean_entry_debit": 1.9223383333333335,
+      "mean_economic_debit": 0.9223383333333334,
+      "mean_fee": 0.005338333333333334,
+      "mean_halfwidth_bp": 61.483237459606194,
+      "mean_net": -0.02233833333333334,
+      "mean_net_stressed": -0.04102666666666666,
+      "total_net_stressed": -2.4616,
+      "stressed_without_best_day": -0.04845789473684211,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10258037259615384,
+        0.017460463179427232
+      ]
+    },
+    "60": {
+      "eligible": 145,
+      "n": 46,
+      "coverage": {
+        "no_two_sided_quote": 92,
+        "scored": 46,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 22,
+      "hits": 42,
+      "hit_rate": 0.9130434782608695,
+      "mean_entry_debit": 1.9329608695652174,
+      "mean_economic_debit": 0.9329608695652173,
+      "mean_fee": 0.004699999999999999,
+      "mean_halfwidth_bp": 66.99753829042342,
+      "mean_net": -0.019917391304347828,
+      "mean_net_stressed": -0.03859130434782609,
+      "total_net_stressed": -1.7752,
+      "stressed_without_best_day": -0.04716744186046511,
+      "stressed_day_bootstrap_90_ci": [
+        -0.11986208556149734,
+        0.02574063673469385
+      ]
+    },
+    "65": {
+      "eligible": 145,
+      "n": 39,
+      "coverage": {
+        "no_two_sided_quote": 99,
+        "scored": 39,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 22,
+      "hits": 36,
+      "hit_rate": 0.9230769230769231,
+      "mean_entry_debit": 1.9375153846153848,
+      "mean_economic_debit": 0.9375153846153845,
+      "mean_fee": 0.004438461538461537,
+      "mean_halfwidth_bp": 71.03293109801697,
+      "mean_net": -0.014438461538461537,
+      "mean_net_stressed": -0.033107692307692296,
+      "total_net_stressed": -1.2911999999999997,
+      "stressed_without_best_day": -0.04158888888888889,
+      "stressed_day_bootstrap_90_ci": [
+        -0.1210941800834824,
+        0.039706288461538446
+      ]
+    },
+    "70": {
+      "eligible": 145,
+      "n": 26,
+      "coverage": {
+        "no_two_sided_quote": 113,
+        "scored": 26,
+        "no_event": 5,
+        "no_strike_pair": 1
+      },
+      "days": 19,
+      "hits": 24,
+      "hit_rate": 0.9230769230769231,
+      "mean_entry_debit": 1.9331653846153845,
+      "mean_economic_debit": 0.9331653846153848,
+      "mean_fee": 0.004703846153846154,
+      "mean_halfwidth_bp": 75.94889589678293,
+      "mean_net": -0.010088461538461543,
+      "mean_net_stressed": -0.028769230769230766,
+      "total_net_stressed": -0.7479999999999999,
+      "stressed_without_best_day": -0.03975,
+      "stressed_day_bootstrap_90_ci": [
+        -0.14762433333333333,
+        0.05579303571428555
+      ]
+    },
+    "75": {
+      "eligible": 145,
+      "n": 19,
+      "coverage": {
+        "no_two_sided_quote": 119,
+        "scored": 19,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 14,
+      "hits": 17,
+      "hit_rate": 0.8947368421052632,
+      "mean_entry_debit": 1.9400421052631582,
+      "mean_economic_debit": 0.9400421052631579,
+      "mean_fee": 0.004252631578947369,
+      "mean_halfwidth_bp": 81.79823672934675,
+      "mean_net": -0.04530526315789474,
+      "mean_net_stressed": -0.06396842105263158,
+      "total_net_stressed": -1.2154,
+      "stressed_without_best_day": -0.07972941176470588,
+      "stressed_day_bootstrap_90_ci": [
+        -0.21733499999999997,
+        0.048572857142857126
+      ]
+    },
+    "85": {
+      "eligible": 145,
+      "n": 9,
+      "coverage": {
+        "no_two_sided_quote": 129,
+        "scored": 9,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 7,
+      "hits": 8,
+      "hit_rate": 0.8888888888888888,
+      "mean_entry_debit": 1.9409222222222222,
+      "mean_economic_debit": 0.9409222222222223,
+      "mean_fee": 0.004255555555555556,
+      "mean_halfwidth_bp": 90.82004175170758,
+      "mean_net": -0.052033333333333334,
+      "mean_net_stressed": -0.07068888888888888,
+      "total_net_stressed": -0.6362,
+      "stressed_without_best_day": -0.10288571428571427,
+      "stressed_day_bootstrap_90_ci": [
+        -0.22857272727272726,
+        0.0456
+      ]
+    },
+    "100": {
+      "eligible": 145,
+      "n": 5,
+      "coverage": {
+        "no_two_sided_quote": 133,
+        "scored": 5,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 5,
+      "hits": 5,
+      "hit_rate": 1.0,
+      "mean_entry_debit": 1.95342,
+      "mean_economic_debit": 0.95342,
+      "mean_fee": 0.0034200000000000003,
+      "mean_halfwidth_bp": 107.08296176918911,
+      "mean_net": 0.04658,
+      "mean_net_stressed": 0.027940000000000003,
+      "total_net_stressed": 0.13970000000000002,
+      "stressed_without_best_day": 0.020950000000000003,
+      "stressed_day_bootstrap_90_ci": [
+        0.013019999999999999,
+        0.04286
+      ]
+    },
+    "125": {
+      "eligible": 145,
+      "n": 2,
+      "coverage": {
+        "no_two_sided_quote": 136,
+        "scored": 2,
+        "no_event": 5,
+        "no_strike_pair": 2
+      },
+      "days": 2,
+      "hits": 1,
+      "hit_rate": 0.5,
+      "mean_entry_debit": 1.97675,
+      "mean_economic_debit": 0.97675,
+      "mean_fee": 0.0017499999999999998,
+      "mean_halfwidth_bp": 129.3941977086779,
+      "mean_net": -0.47675,
+      "mean_net_stressed": -0.49535,
+      "total_net_stressed": -0.9907,
+      "stressed_without_best_day": -0.9907,
+      "stressed_day_bootstrap_90_ci": [
+        -0.9907,
+        0.0
+      ]
+    }
+  },
+  "fresh_holdout_descriptive_sweep": {
+    "10": {
+      "eligible": 158,
+      "n": 143,
+      "coverage": {
+        "scored": 143,
+        "no_strike_pair": 8,
+        "no_event": 7
+      },
+      "days": 32,
+      "hits": 52,
+      "hit_rate": 0.36363636363636365,
+      "mean_entry_debit": 1.3802692307692308,
+      "mean_economic_debit": 0.38026923076923075,
+      "mean_fee": 0.026073426573426574,
+      "mean_halfwidth_bp": 17.168771069009,
+      "mean_net": -0.016632867132867133,
+      "mean_net_stressed": -0.036134965034965036,
+      "total_net_stressed": -5.1673,
+      "stressed_without_best_day": -0.054065467625899276,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10256785555555556,
+        0.03102771575783596
+      ]
+    },
+    "15": {
+      "eligible": 158,
+      "n": 141,
+      "coverage": {
+        "scored": 141,
+        "no_strike_pair": 10,
+        "no_event": 7
+      },
+      "days": 32,
+      "hits": 68,
+      "hit_rate": 0.48226950354609927,
+      "mean_entry_debit": 1.4757226950354612,
+      "mean_economic_debit": 0.47572269503546094,
+      "mean_fee": 0.024162411347517728,
+      "mean_halfwidth_bp": 22.583118361712472,
+      "mean_net": 0.0065468085106382985,
+      "mean_net_stressed": -0.012816312056737587,
+      "total_net_stressed": -1.8070999999999997,
+      "stressed_without_best_day": -0.028919708029197085,
+      "stressed_day_bootstrap_90_ci": [
+        -0.07249117995399598,
+        0.04813169448196021
+      ]
+    },
+    "20": {
+      "eligible": 158,
+      "n": 140,
+      "coverage": {
+        "scored": 140,
+        "no_strike_pair": 9,
+        "no_event": 7,
+        "no_two_sided_quote": 2
+      },
+      "days": 32,
+      "hits": 76,
+      "hit_rate": 0.5428571428571428,
+      "mean_entry_debit": 1.5572564285714285,
+      "mean_economic_debit": 0.5572564285714285,
+      "mean_fee": 0.022185,
+      "mean_halfwidth_bp": 27.74221400770193,
+      "mean_net": -0.014399285714285719,
+      "mean_net_stressed": -0.03364071428571429,
+      "total_net_stressed": -4.709700000000001,
+      "stressed_without_best_day": -0.04835073529411765,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09958119910250356,
+        0.03154942523056652
+      ]
+    },
+    "25": {
+      "eligible": 158,
+      "n": 138,
+      "coverage": {
+        "scored": 138,
+        "no_two_sided_quote": 5,
+        "no_strike_pair": 8,
+        "no_event": 7
+      },
+      "days": 32,
+      "hits": 81,
+      "hit_rate": 0.5869565217391305,
+      "mean_entry_debit": 1.6113036231884061,
+      "mean_economic_debit": 0.6113036231884058,
+      "mean_fee": 0.020144202898550723,
+      "mean_halfwidth_bp": 32.55334405025382,
+      "mean_net": -0.024347101449275356,
+      "mean_net_stressed": -0.04350942028985507,
+      "total_net_stressed": -6.0043,
+      "stressed_without_best_day": -0.057137313432835825,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10703570401547631,
+        0.01991096532091093
+      ]
+    },
+    "30": {
+      "eligible": 158,
+      "n": 140,
+      "coverage": {
+        "no_two_sided_quote": 8,
+        "scored": 140,
+        "no_strike_pair": 3,
+        "no_event": 7
+      },
+      "days": 32,
+      "hits": 94,
+      "hit_rate": 0.6714285714285714,
+      "mean_entry_debit": 1.6743707142857143,
+      "mean_economic_debit": 0.6743707142857143,
+      "mean_fee": 0.017870714285714285,
+      "mean_halfwidth_bp": 38.09583831333414,
+      "mean_net": -0.002942142857142853,
+      "mean_net_stressed": -0.02200785714285714,
+      "total_net_stressed": -3.0810999999999997,
+      "stressed_without_best_day": -0.036287407407407414,
+      "stressed_day_bootstrap_90_ci": [
+        -0.0825740265556254,
+        0.03742271641863631
+      ]
+    },
+    "35": {
+      "eligible": 158,
+      "n": 138,
+      "coverage": {
+        "no_two_sided_quote": 9,
+        "scored": 138,
+        "no_event": 7,
+        "no_strike_pair": 4
+      },
+      "days": 32,
+      "hits": 99,
+      "hit_rate": 0.717391304347826,
+      "mean_entry_debit": 1.7201942028985506,
+      "mean_economic_debit": 0.7201942028985506,
+      "mean_fee": 0.01599130434782609,
+      "mean_halfwidth_bp": 42.507307139850084,
+      "mean_net": -0.0028028985507246354,
+      "mean_net_stressed": -0.021799275362318845,
+      "total_net_stressed": -3.0083000000000006,
+      "stressed_without_best_day": -0.03618345864661654,
+      "stressed_day_bootstrap_90_ci": [
+        -0.08491470544284155,
+        0.037181308212058194
+      ]
+    },
+    "40": {
+      "eligible": 158,
+      "n": 133,
+      "coverage": {
+        "no_two_sided_quote": 12,
+        "scored": 133,
+        "no_event": 7,
+        "no_strike_pair": 6
+      },
+      "days": 31,
+      "hits": 99,
+      "hit_rate": 0.7443609022556391,
+      "mean_entry_debit": 1.763575939849624,
+      "mean_economic_debit": 0.763575939849624,
+      "mean_fee": 0.013951879699248122,
+      "mean_halfwidth_bp": 47.73249253653001,
+      "mean_net": -0.019215037593984956,
+      "mean_net_stressed": -0.0381451127819549,
+      "total_net_stressed": -5.0733000000000015,
+      "stressed_without_best_day": -0.05142343750000001,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09922303418803419,
+        0.02178595905923341
+      ]
+    },
+    "45": {
+      "eligible": 158,
+      "n": 127,
+      "coverage": {
+        "no_two_sided_quote": 16,
+        "no_strike_pair": 8,
+        "scored": 127,
+        "no_event": 7
+      },
+      "days": 30,
+      "hits": 99,
+      "hit_rate": 0.7795275590551181,
+      "mean_entry_debit": 1.801790551181102,
+      "mean_economic_debit": 0.8017905511811022,
+      "mean_fee": 0.012262992125984251,
+      "mean_halfwidth_bp": 52.95410732080091,
+      "mean_net": -0.022262992125984243,
+      "mean_net_stressed": -0.04113543307086614,
+      "total_net_stressed": -5.2242,
+      "stressed_without_best_day": -0.05190737704918032,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09247697244546497,
+        0.01054959291725103
+      ]
+    },
+    "50": {
+      "eligible": 158,
+      "n": 125,
+      "coverage": {
+        "no_two_sided_quote": 19,
+        "scored": 125,
+        "no_event": 7,
+        "no_strike_pair": 7
+      },
+      "days": 30,
+      "hits": 100,
+      "hit_rate": 0.8,
+      "mean_entry_debit": 1.829956,
+      "mean_economic_debit": 0.829956,
+      "mean_fee": 0.010756,
+      "mean_halfwidth_bp": 57.617261801782,
+      "mean_net": -0.02995600000000001,
+      "mean_net_stressed": -0.048784799999999996,
+      "total_net_stressed": -6.0981,
+      "stressed_without_best_day": -0.05934083333333333,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10319958393700789,
+        0.003462310924369745
+      ]
+    },
+    "55": {
+      "eligible": 158,
+      "n": 122,
+      "coverage": {
+        "no_two_sided_quote": 24,
+        "scored": 122,
+        "no_event": 7,
+        "no_strike_pair": 5
+      },
+      "days": 30,
+      "hits": 102,
+      "hit_rate": 0.8360655737704918,
+      "mean_entry_debit": 1.8578639344262293,
+      "mean_economic_debit": 0.8578639344262295,
+      "mean_fee": 0.009257377049180327,
+      "mean_halfwidth_bp": 63.171872199979134,
+      "mean_net": -0.0217983606557377,
+      "mean_net_stressed": -0.04058524590163934,
+      "total_net_stressed": -4.9514,
+      "stressed_without_best_day": -0.05101538461538461,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09797705459956009,
+        0.014620551427182429
+      ]
+    },
+    "60": {
+      "eligible": 158,
+      "n": 122,
+      "coverage": {
+        "no_two_sided_quote": 27,
+        "scored": 122,
+        "no_event": 7,
+        "no_strike_pair": 2
+      },
+      "days": 30,
+      "hits": 103,
+      "hit_rate": 0.8442622950819673,
+      "mean_entry_debit": 1.8803934426229507,
+      "mean_economic_debit": 0.8803934426229508,
+      "mean_fee": 0.007934426229508197,
+      "mean_halfwidth_bp": 68.6495939839606,
+      "mean_net": -0.03613114754098361,
+      "mean_net_stressed": -0.05488442622950819,
+      "total_net_stressed": -6.695899999999999,
+      "stressed_without_best_day": -0.06512393162393162,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10936821428571429,
+        -0.002253940949935824
+      ]
+    },
+    "65": {
+      "eligible": 158,
+      "n": 109,
+      "coverage": {
+        "no_two_sided_quote": 40,
+        "scored": 109,
+        "no_event": 7,
+        "no_strike_pair": 2
+      },
+      "days": 29,
+      "hits": 93,
+      "hit_rate": 0.8532110091743119,
+      "mean_entry_debit": 1.892510091743119,
+      "mean_economic_debit": 0.8925100917431195,
+      "mean_fee": 0.007280733944954128,
+      "mean_halfwidth_bp": 72.7594486481721,
+      "mean_net": -0.03929908256880733,
+      "mean_net_stressed": -0.05803211009174312,
+      "total_net_stressed": -6.3255,
+      "stressed_without_best_day": -0.06768557692307693,
+      "stressed_day_bootstrap_90_ci": [
+        -0.11206605742296917,
+        -0.007488766102551187
+      ]
+    },
+    "70": {
+      "eligible": 158,
+      "n": 93,
+      "coverage": {
+        "no_two_sided_quote": 54,
+        "scored": 93,
+        "no_strike_pair": 4,
+        "no_event": 7
+      },
+      "days": 28,
+      "hits": 81,
+      "hit_rate": 0.8709677419354839,
+      "mean_entry_debit": 1.9020645161290322,
+      "mean_economic_debit": 0.9020645161290324,
+      "mean_fee": 0.006688172043010754,
+      "mean_halfwidth_bp": 78.18246903760294,
+      "mean_net": -0.031096774193548386,
+      "mean_net_stressed": -0.04982043010752688,
+      "total_net_stressed": -4.6333,
+      "stressed_without_best_day": -0.05882727272727273,
+      "stressed_day_bootstrap_90_ci": [
+        -0.10851661439683911,
+        0.004389894444444424
+      ]
+    },
+    "75": {
+      "eligible": 158,
+      "n": 88,
+      "coverage": {
+        "no_two_sided_quote": 61,
+        "scored": 88,
+        "no_event": 7,
+        "no_strike_pair": 2
+      },
+      "days": 27,
+      "hits": 79,
+      "hit_rate": 0.8977272727272727,
+      "mean_entry_debit": 1.9161568181818183,
+      "mean_economic_debit": 0.9161568181818183,
+      "mean_fee": 0.005815909090909091,
+      "mean_halfwidth_bp": 83.95128328951948,
+      "mean_net": -0.018429545454545455,
+      "mean_net_stressed": -0.037126136363636375,
+      "total_net_stressed": -3.267100000000001,
+      "stressed_without_best_day": -0.045574698795180724,
+      "stressed_day_bootstrap_90_ci": [
+        -0.09460155914673561,
+        0.013433561403508768
+      ]
+    },
+    "85": {
+      "eligible": 158,
+      "n": 62,
+      "coverage": {
+        "no_two_sided_quote": 81,
+        "no_strike_pair": 8,
+        "scored": 62,
+        "no_event": 7
+      },
+      "days": 24,
+      "hits": 55,
+      "hit_rate": 0.8870967741935484,
+      "mean_entry_debit": 1.9346661290322582,
+      "mean_economic_debit": 0.934666129032258,
+      "mean_fee": 0.004666129032258065,
+      "mean_halfwidth_bp": 92.59636487558326,
+      "mean_net": -0.04756935483870968,
+      "mean_net_stressed": -0.06623870967741936,
+      "total_net_stressed": -4.106800000000001,
+      "stressed_without_best_day": -0.07695087719298246,
+      "stressed_day_bootstrap_90_ci": [
+        -0.13007918926553672,
+        -0.008388522321428605
+      ]
+    },
+    "100": {
+      "eligible": 158,
+      "n": 39,
+      "coverage": {
+        "no_two_sided_quote": 108,
+        "scored": 39,
+        "no_event": 7,
+        "no_strike_pair": 4
+      },
+      "days": 19,
+      "hits": 36,
+      "hit_rate": 0.9230769230769231,
+      "mean_entry_debit": 1.9524589743589742,
+      "mean_economic_debit": 0.9524589743589745,
+      "mean_fee": 0.003484615384615385,
+      "mean_halfwidth_bp": 108.14451463085192,
+      "mean_net": -0.029382051282051284,
+      "mean_net_stressed": -0.04802051282051282,
+      "total_net_stressed": -1.8727999999999998,
+      "stressed_without_best_day": -0.058305714285714294,
+      "stressed_day_bootstrap_90_ci": [
+        -0.13335809677419355,
+        0.010123255813953486
+      ]
+    },
+    "125": {
+      "eligible": 158,
+      "n": 10,
+      "coverage": {
+        "no_two_sided_quote": 134,
+        "scored": 10,
+        "no_event": 7,
+        "no_strike_pair": 7
+      },
+      "days": 9,
+      "hits": 10,
+      "hit_rate": 1.0,
+      "mean_entry_debit": 1.9720900000000001,
+      "mean_economic_debit": 0.97209,
+      "mean_fee": 0.00209,
+      "mean_halfwidth_bp": 131.82993191990033,
+      "mean_net": 0.027909999999999997,
+      "mean_net_stressed": 0.009309999999999999,
+      "total_net_stressed": 0.09309999999999999,
+      "stressed_without_best_day": 0.004133333333333333,
+      "stressed_day_bootstrap_90_ci": [
+        0.0020666666666666663,
+        0.01956
+      ]
+    }
+  }
+}
